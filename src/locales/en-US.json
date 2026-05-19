@@ -1,0 +1,1949 @@
+{
+  "studioHome": {
+    "slogan": "Mind Creates Myriad Realms · AI Paints Buddhist Realms",
+    "desc": "Connecting traditional wisdom with digital creation, opening a new cross-temporal realm of digital Buddhism",
+    "visionBtn": "Learn About Our Vision",
+    "footerCopyright": "2026 Dharma AI-Agent",
+    "dharmaCardTitle": "Card Generation",
+    "dharmaCardDesc": "",
+    "posterTitle": "Poster Generation",
+    "posterDesc": "",
+    "zenVideoTitle": "Video Generation",
+    "zenVideoDesc": "",
+    "shortVideoTitle": "Video Quick Cut",
+    "shortVideoDesc": ""
+  },
+  "app": {
+    "name": "Dharma",
+    "subtitle": "AI-Agent"
+  },
+  "common": {
+    "date": "Apr 30, 2026",
+    "lunarDate": "Lunar Mar 14",
+    "back": "Back",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "edit": "Edit",
+    "save": "Save",
+    "delete": "Delete",
+    "clear": "Clear"
+  },
+  "nav": {
+    "studio": "AI Creation",
+    "inspiration": "Inspiration",
+    "creations": "My Creations",
+    "audience": "Engagement Care",
+    "analytics": "Analytics",
+    "templeActivities": "Temple Apps",
+    "profile": "Profile",
+    "vision": "Vision"
+  },
+  "topbar": {
+    "status": "Today's creative rhythm is steady",
+    "startCreate": "Start Creating"
+  },
+  "inspiration": {
+    "routeTitle": "Inspiration Plaza",
+    "pageTitle": "Inspiration Plaza",
+    "pageSubtitle": "",
+    "closeDetail": "Close details",
+    "generatedAt": "Generated on",
+    "filters": {
+      "all": "All",
+      "card": "Card",
+      "poster": "Poster",
+      "shortVideo": "Short Video",
+      "searchPlaceholder": "Search title, author, or prompt"
+    },
+    "detail": {
+      "promptLabel": "Artwork Prompt",
+      "styleLabel": "Style",
+      "aspectLabel": "Aspect Ratio",
+      "workshopLabel": "Related Studio",
+      "makeSame": "Make Similar",
+      "useAsReference": "Use as Reference Image"
+    },
+    "modules": {
+      "poster": "Buddhist Poster Generation",
+      "zenVideo": "Zen Video Generation",
+      "shortVideoSlice": "Smart Short Video Slicing",
+      "dharmaCard": "Dharma Quote Card"
+    },
+    "cards": {
+      "item1": { "avatar": "Z", "author": "Zen Realm Master", "title": "Wat Phra That Doi Suthep at Sunset" },
+      "item2": { "avatar": "M", "author": "Melody Hermitage", "title": "Monk Blessing an Elder" },
+      "item3": { "avatar": "Q", "author": "Pure Mind Studio", "title": "Young Tathagata" },
+      "item4": { "avatar": "F", "author": "Joyful Lay Follower", "title": "Happy Life in Thailand" },
+      "item5": { "avatar": "B", "author": "Lotus Step by Step", "title": "Surreal Buddha Landscape" },
+      "item6": { "avatar": "W", "author": "Bell Society", "title": "Theravada Temple Line Art" },
+      "item7": { "avatar": "Y", "author": "Cloud Mountain Practitioner", "title": "Cyberpunk Buddha" },
+      "item8": { "avatar": "Z", "author": "Zen Heart Studio", "title": "Electronic Mood Short" },
+      "item9": { "avatar": "M", "author": "Melody Hermitage", "title": "Projection of the Five Aggregates" },
+      "item10": { "avatar": "Q", "author": "Pure Mind Studio", "title": "Little Monk Awakens to Kindness" },
+      "item11": { "avatar": "F", "author": "Joyful Lay Follower", "title": "One Flower, One World" },
+      "item12": { "avatar": "B", "author": "Lotus Step by Step", "title": "Nano Peacock Feather" }
+    }
+  },
+  "creations": {
+    "routeTitle": "My Creations",
+    "pageTitle": "My Creations",
+    "pageSubtitle": "Manage all of your Zen AI artworks here",
+    "empty": "No works match the current filters",
+    "views": "views",
+    "summary": {
+      "totalWorks": "Total Works",
+      "totalViews": "Total Views",
+      "totalLikes": "Total Likes",
+      "published": "Published",
+      "thisWeek": "this week",
+      "vsPrevious": "vs previous",
+      "engagementRate": "Engagement Rate",
+      "publishRate": "Publish Rate"
+    },
+    "filters": {
+      "searchPlaceholder": "Search work title or description",
+      "type": "Type",
+      "status": "Status",
+      "all": "All",
+      "typeSummary": "Card / Poster / Short Video",
+      "selectedCount": "{count} selected"
+    },
+    "types": {
+      "dharmaCard": "Card",
+      "poster": "Poster",
+      "zenVideo": "Short Video",
+      "shortVideoSlice": "Short Video"
+    },
+    "status": {
+      "published": "Published",
+      "unpublished": "Unpublished"
+    },
+    "card": {
+      "pending": "Pending Publish",
+      "goPublish": "Publish",
+      "republish": "Republish",
+      "continueEdit": "Continue Editing",
+      "viewDetails": "View Details",
+      "views": "views"
+    },
+    "detail": {
+      "title": "Work Details",
+      "close": "Close details",
+      "createdAt": "Created on",
+      "workType": "Work Type",
+      "ratio": "Aspect Ratio",
+      "publishMetrics": "Publishing Channels and Metrics",
+      "publishedAgo": "Published 2 hours ago",
+      "promptLabel": "Generation Prompt",
+      "copyLink": "Copy Share Link",
+      "deleteWork": "Delete Work",
+      "continueEdit": "Continue Editing",
+      "republish": "Republish"
+    },
+    "works": {
+      "item0": { "title": "Morning Bell Gatha Card" },
+      "item1": { "title": "Thai Zen Oil Painting" },
+      "item2": { "title": "Alms Line at the Zen Courtyard" },
+      "item3": { "title": "Bangkok Floating Market" },
+      "item4": { "title": "Cyber Zen Heart" },
+      "item5": { "title": "Digital Buddha Realm" }
+    },
+    "review": {
+      "title": "AI Content Compliance Review",
+      "checkingTitle": "Reviewing",
+      "passed": "Approved",
+      "failed": "Not Approved",
+      "checkingSubtitle": "AI is performing a full compliance review",
+      "passedSubtitle": "The content aligns with Buddhist values and platform publishing rules",
+      "failedSubtitle": "Potential risks were found. Please revise before publishing",
+      "scoreLabel": "Compliance Score",
+      "conclusionLabel": "Review Conclusion",
+      "detailsLabel": "Detailed Suggestions",
+      "conclusionChecking": "Evaluating",
+      "conclusionPassed": "Recommended to publish",
+      "conclusionFailed": "Risk detected",
+      "commentsChecking": "Analyzing thematic fit, visual quality, copyright risk, and platform policy compliance...",
+      "commentsPassed": "Compliance: composition is solid and matches the Zen theme.\nVisual quality: high definition, clean, and balanced.\nCopyright risk: AI-generated with no obvious infringement risk.\nPlatform policy: meets YouTube / Facebook / TikTok / Line / Instagram standards.",
+      "commentsFailed": "Minor artifacts are present in parts of the image. Regeneration is recommended.\nSome title wording or background motifs may trigger platform misclassification. Consider revising.",
+      "passedAction": "Approved, go to publishing",
+      "backToEdit": "Back to editing"
+    }
+  },
+  "creationsPublish": {
+    "routeTitle": "One-Click Publish",
+    "backToCreations": "Back to My Creations",
+    "pageTitle": "One-Click Publish",
+    "pageSubtitle": "Generate titles, tags, and covers for Zen works and publish across platforms",
+    "previewLabel": "AI-generated cover and title preview",
+    "channelLabel": "Choose Publishing Channels",
+    "channelHint": "Bound accounts have been synced automatically",
+    "aiTitleLabel": "AI Recommended Titles",
+    "refreshBatch": "Refresh",
+    "tagLabel": "Tag Recommendations",
+    "customTitlePlaceholder": "You can also enter a custom title",
+    "customTagPlaceholder": "Enter a custom tag",
+    "add": "Add",
+    "coverLabel": "Cover Recommendations",
+    "refreshCover": "Refresh Covers",
+    "uploadCustomCover": "Upload Custom Cover",
+    "bestTimeLabel": "AI Best Publishing Time Suggestion",
+    "bestTimeSuggestion": "Suggested publish time: {date} {time}",
+    "syncLabel": "Publish to all selected platforms",
+    "confirmPublish": "Confirm Publish",
+    "currentDate": "Current date: {date}",
+    "channelJoiner": ", ",
+    "titlePool": {
+      "title1": "[Zen Heart] See stillness in a single cup of tea",
+      "title2": "Under the Bodhi Tree: finding the deepest peace within",
+      "title3": "Nothing in life disturbs us more than ourselves: a visual to calm the mind",
+      "title4": "One flower, one world; one leaf, one Bodhi: a visual cleansing",
+      "title5": "Practice is not about meeting the Buddha, but meeting a better self"
+    },
+    "tags": {
+      "tag1": "#ZenPractice",
+      "tag2": "#Stillness",
+      "tag3": "#BuddhistAesthetics",
+      "tag4": "#Mindfulness",
+      "tag5": "#TraditionalCulture",
+      "tag6": "#InnerGrowth"
+    },
+    "publishTimes": {
+      "time1": {
+        "label": "Today 20:30 (current recommendation - peak traffic)",
+        "reason": "Based on historical platform data and Buddhist audience activity, publishing at this time can raise engagement by 45%."
+      },
+      "time2": {
+        "label": "Tomorrow 08:00 (morning practice - high retention)",
+        "reason": "Morning chanting time offers a calm mindset and the highest acceptance for Dharma content."
+      },
+      "time3": {
+        "label": "Tomorrow 12:30 (lunch break inspiration)",
+        "reason": "Zen aesthetics provide relief during fragmented midday breaks."
+      },
+      "time4": {
+        "label": "Tomorrow 21:00 (before-sleep meditation)",
+        "reason": "Quiet content performs well before sleep, with stronger save and share intent."
+      }
+    },
+    "review": {
+      "title": "AI Publishing Review",
+      "checkingTitle": "Reviewing",
+      "passed": "Approved",
+      "failed": "Not Approved",
+      "checkingSubtitle": "AI is running a full publishing compliance review",
+      "passedSubtitle": "The content aligns with Buddhist values and publishing rules across platforms",
+      "failedSubtitle": "There is copyright or platform policy risk",
+      "scoreLabel": "Compliance Score",
+      "conclusionLabel": "Review Conclusion",
+      "detailsLabel": "Detailed Suggestions",
+      "conclusionChecking": "Evaluating",
+      "conclusionPassed": "Recommended to publish",
+      "conclusionFailed": "Risk detected",
+      "commentsChecking": "Scanning visual elements, image quality, copyright risk, Buddhist values, and platform rules...",
+      "commentsPassed": "Compliance: composition is rigorous and fully aligned with the Zen theme.\nVisual quality: high definition, clean, and warm.\nCopyright risk: all elements are AI-generated with no infringement risk.\nPlatform policy: compliant with mainstream platform standards.",
+      "commentsFailed": "Image quality: minor artifacts appear in the background and regeneration is recommended.\nCopyright risk: some background motifs may resemble known works and should be adjusted.\nPlatform policy: the title wording should be softened further.",
+      "passAction": "Approve and Continue Publishing",
+      "backAction": "Back to Edit"
+    },
+    "confirm": {
+      "title": "Confirm Publishing Again",
+      "subtitle": "This work will be published to the following platforms. Confirm to start syncing.",
+      "publishTitle": "Publish Title",
+      "platforms": "Platforms",
+      "scheduleTime": "Scheduled publish time: {date} {time}",
+      "confirm": "Confirm Publish"
+    },
+    "success": {
+      "title": "Published Successfully",
+      "message": "The work has been published to {platforms}. You can return to My Creations to view performance data."
+    }
+  },
+  "audience": {
+    "routeTitle": "Engagement Care",
+    "automationRouteTitle": "Automation Config",
+    "pageTitle": "Audience Engagement",
+    "pageSubtitle": "Build deeper connections with followers across global platforms",
+    "tabs": { "sync": "Audience Sync", "tag": "Tags", "push": "Push Management", "bot": "AI Assistant" },
+    "sync": {
+      "syncing": "Syncing...",
+      "syncNow": "Sync All Platform Data",
+      "filters": {
+        "channel": "Channel:",
+        "gender": "Gender:",
+        "syncTime": "Sync Time:",
+        "allChannels": "All Channels",
+        "genders": { "all": "All", "male": "Male", "female": "Female", "unknown": "Unknown" }
+      },
+      "metrics": {
+        "totalAudience": "Total Audience",
+        "newSyncedToday": "Synced Today",
+        "pendingTagging": "Pending Tagging",
+        "reachable": "Batch Reachable",
+        "vsYesterday": "vs yesterday",
+        "fiveChannels": "5 channels",
+        "aiSuggestionAvailable": "AI suggestions available",
+        "activeAudience": "Active audience"
+      },
+      "table": {
+        "userId": "User ID",
+        "username": "Username",
+        "ageGender": "Age / Gender",
+        "contact": "Contact",
+        "channel": "Channel",
+        "syncTime": "Sync Time",
+        "tag": "Tag",
+        "actions": "Actions",
+        "detail": "Details",
+        "summary": "Showing 1-{shown} of {total}; selected {selected}"
+      },
+      "detail": {
+        "title": "Audience Details",
+        "defaultPrivateMessage": "Amitabha. May your day be filled with Dharma joy. Registration for the May group practice is now open and you are warmly invited to join.",
+        "fields": {
+          "ageGender": "Age / Gender:",
+          "ageGenderValue": "{age} / {gender}",
+          "contact": "Contact:",
+          "channel": "Source Channel:",
+          "syncTime": "Sync Time:",
+          "userTags": "User Tags",
+          "note": "Interaction Notes",
+          "history": "Interaction History (Last 30 Days)",
+          "privateMessage": "Direct Message"
+        },
+        "actions": {
+          "close": "Close",
+          "sendPrivateMessage": "Send Message"
+        }
+      },
+      "users": {
+        "item1": { "name": "Melody Companion" },
+        "item2": { "name": "Pure Walker" },
+        "item3": { "name": "Young Novice of Awakening" }
+      },
+      "batchTag": {
+        "button": "Batch Tags",
+        "title": "Manage Audience Tags in Batch",
+        "subtitle": "Import or export audience data and apply or remove tags in bulk",
+        "selectedCount": "Current selection: {count} audience members",
+        "exportAudience": "Export Audience",
+        "importAudience": "Import Audience",
+        "operationType": "Operation Type",
+        "addModeStatus": "In progress: batch add",
+        "removeModeStatus": "In progress: batch remove",
+        "addTags": "Add Tags in Batch",
+        "removeTags": "Remove Tags in Batch",
+        "targetTags": "Target Tags",
+        "note": "Batch actions are applied immediately. The system will process them in the background and refresh statistics automatically. Last used: {time}",
+        "confirmAction": "Confirm",
+        "finish": "Complete Batch Tagging"
+      },
+      "batchPush": {
+        "button": "Batch Push",
+        "title": "Batch Push Settings",
+        "sendNow": "Send Now",
+        "scheduleSend": "Scheduled Send",
+        "targetAudience": "Target audience: {count} selected members",
+        "crossPlatformSync": "Cross-platform synchronized send",
+        "fields": {
+          "title": "Push Title",
+          "content": "Push Content",
+          "sendTime": "Send Time"
+        },
+        "placeholders": {
+          "content": "Enter the push message content..."
+        },
+        "defaultTitle": "Batch Care Reminder",
+        "createTask": "Create Push Task",
+        "confirm": "Confirm Batch Push"
+      },
+      "toasts": {
+        "synced": "Audience data across all platforms has been synced",
+        "privateSent": "Private message sent to {name}",
+        "batchTagged": "Updated tags for {count} audience members",
+        "batchPushCreated": "Batch push task created: {time}"
+      }
+    },
+    "tag": {
+      "autoTitle": "Auto Tagging System",
+      "configureRules": "Configure Rules",
+      "manualTitle": "Manual Tag Management",
+      "linkedCount": "Linked to {count} users",
+      "groups": { "activity": "Activity Tags", "interest": "Interest Tags", "identity": "Identity Tags" },
+      "rules": {
+        "activityTitle": "Activity Rules",
+        "interestTitle": "Interest Rules",
+        "identityTitle": "Identity Rules",
+        "activityDesc": "Segment users automatically by watch, comments, DMs, and event participation.",
+        "interestDesc": "Recognize user interests through content preferences and keyword behavior.",
+        "identityDesc": "Classify users automatically by donations, volunteering, and participation history."
+      },
+      "groupTags": {
+        "frequentCeremony": "Frequent Ceremony Guest",
+        "dailyCheckIn": "Daily Check-In",
+        "quietUser": "Quiet User",
+        "meditationInterest": "Meditation Interest",
+        "scriptureStudy": "Scripture Study",
+        "volunteerIntent": "Volunteer Intent",
+        "donor": "Donor",
+        "seniorVolunteer": "Senior Volunteer",
+        "beginner": "Beginner"
+      },
+      "defaultTags": { "tag1": "Meditation Lovers", "tag2": "Senior Lay Practitioners", "tag3": "Volunteer Group", "tag4": "Recent Event Participants" },
+      "manualTags": {
+        "keyFocus": { "name": "Priority Follow-Up" },
+        "eventPreRegister": { "name": "Offline Event Pre-Registration" }
+      },
+      "ruleConfig": {
+        "title": "Tag Rule Configuration",
+        "subtitle": "Configure rules, scan scope, and conditions for automated tagging",
+        "fields": {
+          "name": "Rule Name",
+          "type": "Rule Type",
+          "scan": "Scan Scope",
+          "threshold": "Trigger Threshold",
+          "condition": "Evaluation Condition"
+        },
+        "placeholders": {
+          "name": "Example: High-Intent Event Signup",
+          "threshold": "Example: Comments / DMs >= 5",
+          "condition": "Enter keywords, behavior frequency, identity conditions, or AI semantic rules..."
+        },
+        "typeOptions": {
+          "interest": "Interest Rules",
+          "identity": "Identity Rules",
+          "manualReview": "Manual Review Rules"
+        },
+        "scanOptions": {
+          "recent30": "Cross-platform interactions in the last 30 days",
+          "recent90": "Ceremony and offering records in the last 90 days",
+          "allHistory": "All historical content preferences"
+        },
+        "previewTitle": "Tag Rule Preview",
+        "pendingThreshold": "threshold pending",
+        "previewSummary": "When an audience member meets the \"{threshold}\" condition within \"{scan}\", the system will automatically recommend or apply the tag under \"{type}\" and place it in the manual review queue.",
+        "saveButton": "Save Tag Rule Configuration"
+      },
+      "newTag": {
+        "button": "New Tag",
+        "title": "New Tag",
+        "subtitle": "Create and manage manual tags",
+        "fields": {
+          "name": "Tag Name",
+          "type": "Tag Type",
+          "scan": "Tag Scan and Options",
+          "color": "Tag Color",
+          "icon": "Buddhist Icon",
+          "scenario": "Usage Scenario and Example",
+          "description": "Tag Description"
+        },
+        "placeholders": {
+          "name": "Example: May Ceremony Intent",
+          "scenario": "Example: Used for users interested in the May ceremony, followed by reminders and signup links...",
+          "description": "Describe the intended audience and purpose of this tag..."
+        },
+        "types": { "manual": "Manual Tag", "auto": "Auto Tag", "activity": "Event Tag", "identity": "Identity Tag", "interest": "Interest Tag" },
+        "colors": {
+          "red": "Cinnabar Red",
+          "blue": "Lake Blue",
+          "green": "Bamboo Green",
+          "purple": "Lotus Purple",
+          "amber": "Temple Gold"
+        },
+        "scanOptions": {
+          "allAudience": "All audience profiles",
+          "recent30": "Interaction records from the last 30 days",
+          "eventsAndOfferings": "Ceremony signups and offering records",
+          "aiPreference": "AI content preference recognition"
+        },
+        "icons": { "lotus": "Lotus", "prayer": "Prayer", "vow": "Vow", "bodhi": "Bodhi", "morning": "Morning Light" },
+        "smartRulesTitle": "Smart Rule Configuration",
+        "smartRuleCondition": "When this is met:",
+        "estimatedCoverage": "Estimated reach: {count} audience members",
+        "applySample": "Click to autofill",
+        "samples": {
+          "event": {
+            "title": "Event Organization",
+            "content": "Useful for sign-up campaigns, check-in reminders, and offline ceremony warmups so operators can quickly find high-intent groups."
+          },
+          "classification": {
+            "title": "Audience Segmentation",
+            "content": "Useful for segmenting by interest, interaction frequency, or offering behavior, then following up with automated outreach."
+          }
+        },
+        "preview": {
+          "title": "The preview updates automatically based on the color and icon you choose",
+          "effectTitle": "Live Tag Preview",
+          "effectHint": "The preview updates automatically based on the color and icon you choose",
+          "namePreview": "Tag Name Preview",
+          "scenarioPreview": "The usage scenario preview appears here so you can confirm how the tag will be used in operations.",
+          "scanRange": "Scan scope: {scan}"
+        },
+        "createButton": "Create Tag"
+      },
+      "toasts": { "ruleSaved": "Tag rule saved: {name}", "tagCreated": "Tag created", "editingTag": "Editing tag: {name}", "tagDeleted": "Tag deleted" }
+    },
+    "push": {
+      "title": "Push Management",
+      "newTask": "New Push Task",
+      "subtabs": { "history": "Task History", "config": "Push Config" },
+      "metrics": { "sentToday": "Sent Today", "pendingTasks": "Pending Tasks", "avgClickRate": "Avg Click Rate", "convertedSubscribers": "Converted Subscribers" },
+      "types": { "instant": "Instant Push", "scheduled": "Scheduled Push" },
+      "status": { "sentDone": "Completed", "pending": "Pending" },
+      "history": {
+        "title": "Push History",
+        "fullLog": "View Full Log",
+        "table": { "title": "Title", "type": "Type", "time": "Time", "people": "Audience", "interactions": "Interactions", "status": "Status" }
+      },
+      "config": {
+        "metrics": { "totalConfigs": "Total Configs", "enabled": "Enabled", "disabled": "Disabled", "lastRun": "Last Run", "estimatedAudience": "Estimated Audience" },
+        "statusOptions": { "all": "All Statuses", "enabled": "Enabled", "disabled": "Disabled" },
+        "searchPlaceholder": "Search config name or trigger...",
+        "newAutomation": "New Automation Config",
+        "selected": "{count} selected",
+        "batchEnable": "Enable Selected",
+        "batchDisable": "Disable Selected",
+        "batchDelete": "Delete Selected",
+        "table": { "name": "Config Name", "trigger": "Trigger", "action": "Action", "status": "Status", "createdAt": "Created At", "actions": "Actions" },
+        "enabled": "Enabled",
+        "disabled": "Disabled",
+        "enable": "Enable",
+        "disable": "Disable",
+        "test": "Run Test",
+        "copy": "Copy",
+        "copySuffix": "Copy",
+        "toasts": { "batchEnabled": "Selected configs enabled", "batchDisabled": "Selected configs disabled", "batchDeleted": "Selected configs deleted", "testPassed": "{name} test passed", "copied": "Config copied", "deleted": "Config deleted" }
+      },
+      "create": {
+        "title": "Create Push Task",
+        "subtitle": "Create personalized Dharma messages and reach each follower precisely",
+        "editorTitle": "Push Content Editor",
+        "fields": { "title": "Push Title", "content": "Push Content", "link": "Landing Link (optional)" },
+        "placeholders": { "title": "Example: Vesak Ceremony Notice", "content": "Enter the Dharma message or announcement here..." },
+        "contentCount": "Entered {count} / {max} characters",
+        "aiTitle": "AI Push Optimization",
+        "aiOptions": {
+          "item1": { "title": "AI Content Personalization", "desc": "Automatically optimize copy based on audience profiles." },
+          "item2": { "title": "AI Best Send Time", "desc": "Automatically analyze the highest-converting time." },
+          "item3": { "title": "AI Best Audience Segment", "desc": "Recommend the most relevant audience precisely." }
+        },
+        "sendSettings": {
+          "title": "Send Settings",
+          "time": "Send Time",
+          "sendNow": "Send Now",
+          "scheduleSend": "Schedule",
+          "recurringSend": "Recurring",
+          "estimatedAudience": "Estimated Reach",
+          "estimatedAudienceValue": "2,480 users"
+        },
+        "preview": { "title": "Preview", "now": "Now", "titlePlaceholder": "Title preview...", "contentPlaceholder": "Content preview will appear here..." },
+        "confirm": { "title": "Confirm Publish", "button": "Confirm Publish", "message": "You are about to publish \"{title}\" to {count} audience members. The system will execute it according to the current configuration." },
+        "cancel": "Cancel and Return",
+        "unnamedPush": "Untitled Push",
+        "toasts": { "published": "Push task confirmed and published" }
+      },
+      "auto": {
+        "defaultConfigName": "Welcome Bundle for New Followers",
+        "defaultConfigDesc": "Automation interaction config",
+        "toasts": { "saved": "Automation config saved", "enabled": "Automation config enabled" },
+        "steps": { "step1": "Basic Info", "step2": "Triggers", "step3": "Actions", "step4": "Advanced" },
+        "basic": {
+          "priority": { "low": "Low", "medium": "Medium", "high": "High" },
+          "templates": {
+            "welcome": { "title": "Welcome New Users", "desc": "Send a welcome and onboarding guide when someone follows or joins for the first time." },
+            "reminder": { "title": "Event Reminder", "desc": "Remind registered users before ceremonies, teachings, and other events begin." }
+          }
+        },
+        "trigger": {
+          "time": { "title": "Time Trigger", "desc": "Support scheduled, specific date, or recurring triggers." },
+          "event": { "title": "Event Trigger", "desc": "Trigger based on follow, first offering, registration, and more." },
+          "behavior": { "title": "Behavior Trigger", "desc": "Trigger on completion, check-in, comments, and other behaviors." },
+          "content": { "title": "Content Trigger", "desc": "Use AI to detect keywords and sentiment." },
+          "timeOptions": {
+            "scheduled": { "title": "Scheduled Trigger", "desc": "Trigger at a specific date and time" },
+            "recurring": { "title": "Recurring Trigger", "desc": "Trigger at a fixed daily, weekly, or monthly time" }
+          },
+          "events": { "follow": "New Follower", "donation": "First Online Offering", "offlineSignup": "Offline Event Signup" },
+          "behaviors": {
+            "item1": { "name": "Watch completion reaches 100%", "source": "Short video watching" },
+            "item2": { "name": "Accumulated check-ins reach 7", "source": "Check-in activity" }
+          }
+        },
+        "actions": { "modes": { "template": "Use Template", "custom": "Custom Content", "ai": "AI Generated" } }
+      },
+      "bot": {
+        "title": "AI Assistant",
+        "status": { "running": "Running", "paused": "Paused" },
+        "metrics": { "responsesToday": "Responses Today", "avgResponseTime": "Avg Response Time", "resolutionRate": "Resolution Rate" },
+        "actions": {
+          "stop": "Emergency Stop Bot",
+          "restart": "Restart Bot",
+          "saveConfig": "Save AI Assistant Settings"
+        },
+        "autoReply": {
+          "title": "Keyword Auto Reply Settings and Rule Examples",
+          "addRule": "+ Add New Reply Rule",
+          "keywordPrefix": "Keywords: ",
+          "replyPrefix": "Reply: ",
+          "samples": {
+            "greeting": {
+              "keywords": "Amitabha, hello, good morning",
+              "reply": "Amitabha. May your day be filled with Dharma joy."
+            },
+            "location": {
+              "keywords": "address, ceremony, how to get there",
+              "reply": "The temple is located at... You can take... [send location card]"
+            }
+          }
+        },
+        "autoLike": {
+          "title": "Auto Like Settings",
+          "toggle": "Enable Auto Like",
+          "interval": "Like Interval",
+          "to": "to",
+          "seconds": "seconds",
+          "scope": "Scope: relevant posts and comments published by audience members"
+        },
+        "autoFollow": {
+          "title": "Auto Follow Settings",
+          "toggle": "Enable Auto Follow",
+          "condition": "Follow Trigger Condition",
+          "target": "Goal: build a highly engaged core audience community",
+          "conditions": {
+            "interactionFrequency": "Interaction frequency > 5 times/week",
+            "firstDonation": "After completing the first donation",
+            "registeredOverYear": "Registered for more than 1 year"
+          }
+        },
+        "toasts": { "saved": "AI assistant settings saved", "replyRuleAdded": "New reply rule added" },
+        "replyRule": {
+          "title": "New Keyword Auto Reply",
+          "subtitle": "Configure keywords, match mode, and reply content",
+          "fields": {
+            "keywords": "Keywords and Example",
+            "match": "Match Mode and Options",
+            "reply": "Auto Reply Content and Notes"
+          },
+          "placeholders": {
+            "keywords": "Example: registration, group practice, event",
+            "reply": "Enter the auto reply content shown after the keyword is matched"
+          },
+          "saveImmediately": "Enable immediately after saving",
+          "saveButton": "Save Reply Rule",
+          "match": { "fuzzy": "Fuzzy Match", "exact": "Exact Match", "semantic": "Semantic Match" }
+        }
+      }
+    },
+    "bot": {
+      "title": "AI Assistant",
+      "status": { "running": "Running", "paused": "Paused" },
+      "metrics": { "responsesToday": "Responses Today", "avgResponseTime": "Avg Response Time", "resolutionRate": "Resolution Rate" },
+      "actions": {
+        "stop": "Emergency Stop Bot",
+        "restart": "Restart Bot",
+        "saveConfig": "Save AI Assistant Settings"
+      },
+      "autoReply": {
+        "title": "Keyword Auto Reply Settings and Rule Examples",
+        "addRule": "+ Add New Reply Rule",
+        "keywordPrefix": "Keywords: ",
+        "replyPrefix": "Reply: ",
+        "samples": {
+          "greeting": {
+            "keywords": "Amitabha, hello, good morning",
+            "reply": "Amitabha. May your day be filled with Dharma joy."
+          },
+          "location": {
+            "keywords": "address, ceremony, how to get there",
+            "reply": "The temple is located at... You can take... [send location card]"
+          }
+        }
+      },
+      "autoLike": {
+        "title": "Auto Like Settings",
+        "toggle": "Enable Auto Like",
+        "interval": "Like Interval",
+        "to": "to",
+        "seconds": "seconds",
+        "scope": "Scope: relevant posts and comments published by audience members"
+      },
+      "autoFollow": {
+        "title": "Auto Follow Settings",
+        "toggle": "Enable Auto Follow",
+        "condition": "Follow Trigger Condition",
+        "target": "Goal: build a highly engaged core audience community",
+        "conditions": {
+          "interactionFrequency": "Interaction frequency > 5 times/week",
+          "firstDonation": "After completing the first donation",
+          "registeredOverYear": "Registered for more than 1 year"
+        }
+      },
+      "toasts": { "saved": "AI assistant settings saved", "replyRuleAdded": "New reply rule added" },
+      "replyRule": {
+        "title": "New Keyword Auto Reply",
+        "subtitle": "Configure keywords, match mode, and reply content",
+        "fields": {
+          "keywords": "Keywords and Example",
+          "match": "Match Mode and Options",
+          "reply": "Auto Reply Content and Notes"
+        },
+        "placeholders": {
+          "keywords": "Example: registration, group practice, event",
+          "reply": "Enter the auto reply content shown after the keyword is matched"
+        },
+        "saveImmediately": "Enable immediately after saving",
+        "saveButton": "Save Reply Rule",
+        "match": { "fuzzy": "Fuzzy Match", "exact": "Exact Match", "semantic": "Semantic Match" }
+      }
+    },
+    "automation": {
+      "pageTitle": "New Automation Config",
+      "easyMode": "Easy Mode",
+      "proMode": "Pro Mode",
+      "saveDraft": "Save Draft",
+      "saveAndEnable": "Save and Enable",
+      "header": {
+        "newTitle": "New Automation Config",
+        "editTitle": "Edit Automation Config"
+      },
+      "steps": { "step1": "Basic Info", "step2": "Triggers", "step3": "Actions", "step4": "Advanced" },
+      "templates": {
+        "welcome": { "title": "Welcome New Users", "desc": "Send a welcome and onboarding guide when someone follows or joins for the first time." },
+        "reminder": { "title": "Event Reminder", "desc": "Remind registered users before ceremonies, teachings, and other events begin." }
+      },
+      "templateSelector": {
+        "title": "Choose a Configuration Template",
+        "more": "More templates..."
+      },
+      "fields": {
+        "name": "Config Name and Example",
+        "desc": "Config Description and Example",
+        "priority": "Priority",
+        "initialStatus": "Initial Status",
+        "enableImmediately": "Enable immediately after creation"
+      },
+      "placeholders": { "name": "Example: Morning Meditation Guide", "desc": "Briefly describe the goal and expected outcome of this automation..." },
+      "trigger": {
+        "addBehaviorCondition": "+ Add Behavior Condition",
+        "contentTitle": "Content Trigger (AI Recognition)",
+        "keywordLabel": "Recognized Keywords and Description",
+        "keywordPlaceholder": "Separate multiple keywords with commas",
+        "sentimentLabel": "Sentiment Recognition and Options",
+        "sentimentOptions": {
+          "all": "Any",
+          "positive": "Positive / Joyful",
+          "negative": "Negative / Needs Help",
+          "neutral": "Neutral"
+        }
+      },
+      "actions": {
+        "contentConfig": "Push Content Configuration",
+        "templateDescription": "Namo Amitabha. Automatically render the audience nickname, source platform, and latest interaction topic.",
+        "previewFullContent": "Preview Full Content",
+        "channel": "Push Channel",
+        "executionTiming": "Execution Timing Strategy and Options",
+        "executionTimingHint": "Based on the audience member's behavior over the last 30 days, AI will send at the time they are most likely to click.",
+        "executionOptions": {
+          "sendNow": "Send Immediately",
+          "delayFiveMinutes": "Send After 5 Minutes",
+          "aiOptimized": "AI-Optimized Timing"
+        },
+        "audienceFilter": "Target Audience Filter",
+        "dynamicFilter": "Dynamic Filter Conditions",
+        "configureFilter": "Configure Filter",
+        "tagFilter": "Tag: Beginner",
+        "regionFilter": "Region: East Asia",
+        "estimatedCoverage": "Estimated coverage: ",
+        "peopleUnit": "people",
+        "simulateCoverage": "Simulate Covered Audience"
+      },
+      "advanced": {
+        "frequencyTitle": "Frequency Limits and Cooldown",
+        "triggerLimit": "Trigger Limit",
+        "triggerLimitUnit": "times",
+        "cooldown": "Cooldown Time",
+        "cooldownUnit": "hours",
+        "activeWindow": "Active Time Window",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "quietHours": "Do Not Send Time Window (Quiet Hours)",
+        "testingTitle": "Testing and Forecast",
+        "simulateTest": "Run Simulated Trigger Test",
+        "predictedConversion": "Predicted Conversion Rate",
+        "predictedComplaint": "Predicted Complaint Rate",
+        "aiRecommendation": "AI predicts that this configuration will cause very little disruption to the audience under the current settings and recommends deployment."
+      },
+      "common": {
+        "previous": "Previous",
+        "next": "Next",
+        "completeHint": "Please complete all required fields before continuing",
+        "completePreview": "Finish Preview"
+      }
+    }
+  },
+  "analytics": {
+    "routeTitle": "Analytics",
+    "pageTitle": "Analytics",
+    "pageSubtitle": "Understand cross-platform Dharma reach and sense the joy of your audience",
+    "exportReport": "Export Analytics Report",
+    "itemUnit": "items",
+    "rangeTo": "to",
+    "currentPeriod": "Current period: ",
+    "aiTitle": "AI Operation Suggestions",
+    "refreshSuggestion": "Refresh Suggestions",
+    "refreshing": "Refreshing",
+    "currentPerformance": "Current Performance",
+    "aiSuggestion": "AI Optimization Suggestion",
+    "expectedLift": "Expected Lift",
+    "summaryTitle": "All-Channel Summary",
+    "publishSectionTitle": "Content Mix and Publishing Trend",
+    "compositionRatio": "Composition",
+    "publishTrend": "Trend",
+    "totalPublished": "Total Published",
+    "workTypeBreakdown": "Content Type Breakdown",
+    "loading": "Loading...",
+    "noData": "No data",
+    "regionDistribution": "Audience Region Distribution",
+    "fansGrowthTrend": "Follower Growth Trend",
+    "newFollowers": "New Followers",
+    "netGrowth": "Net Growth",
+    "active24Hours": "24-Hour Activity",
+    "currentSelectedHour": "Selected: {hour}, ",
+    "bestPublishWindow": "recommended publish time is around {hour}.",
+    "topWorksTitle": "Top Performing Works",
+    "viewAllCreations": "View All Creations",
+    "publishedAtShort": "Published on",
+    "publishNote": "Long-form video output increased by 15% this month, driving a 22% rise in cross-channel views.",
+    "detail": "Details",
+    "detailPublishedAt": "Published at:",
+    "adoptedSuggestion": "Publishing suggestion adopted",
+    "channelInteractionTrend": "Channel Interaction Trend (7 days)",
+    "channelTrafficShare": "Channel Traffic Share Comparison",
+    "footer": "Digital Dharma · Analytics Wisdom",
+    "chartSeries": {
+      "publishComposition": "Published Composition",
+      "publishCount": "Published Count",
+      "audienceRegion": "Audience Region",
+      "activity": "Activity",
+      "trafficShare": "Channel Traffic Share"
+    },
+    "suggestions": {
+      "bestPublishTime": {
+        "title": "Best Publish Time",
+        "analysis": "20:00 - 21:30 is the traffic peak",
+        "suggestion": "Publish long-form videos during this window",
+        "expectation": "Engagement rate up 32%"
+      },
+      "contentTypeRecommendation": {
+        "title": "Content Type Recommendation",
+        "analysis": "Short-form completion rate reached 68%",
+        "suggestion": "Produce more of the \"Zen Tea, One Taste\" series",
+        "expectation": "Follower conversion up 2.5x"
+      },
+      "engagementConversionStrategy": {
+        "title": "Engagement Conversion Strategy",
+        "analysis": "High-frequency questions are rising in comments",
+        "suggestion": "Host livestreams around daily practice topics",
+        "expectation": "Core audience retention up 15%"
+      },
+      "longVideoOptimization": {
+        "title": "Long-Form Video Optimization",
+        "analysis": "4K videos retain viewers better",
+        "suggestion": "Improve post-production quality and add bilingual subtitles",
+        "expectation": "Global CTR up 20%"
+      },
+      "seoKeywords": {
+        "title": "SEO Keywords",
+        "analysis": "Search volume for Mindfulness is rising",
+        "suggestion": "Add English meditation keywords to titles and descriptions",
+        "expectation": "Search recommendation share up 15%"
+      },
+      "communityInteraction": {
+        "title": "Community Interaction",
+        "analysis": "Poll posts are driving very high participation",
+        "suggestion": "Publish two community polls every week",
+        "expectation": "Channel activity up 10%"
+      },
+      "trendingAudio": {
+        "title": "Trending Audio",
+        "analysis": "Ethereal music is trending lately",
+        "suggestion": "Use popular Zen-style audio as background music",
+        "expectation": "Recommendation-feed exposure up 45%"
+      },
+      "fastPacedEditing": {
+        "title": "Fast-Paced Editing",
+        "analysis": "Drop-off in the first 3 seconds is high",
+        "suggestion": "Open with visually striking Buddha imagery",
+        "expectation": "Completion rate up 18%"
+      },
+      "duetChallenge": {
+        "title": "Duet Challenge",
+        "analysis": "Followers enjoy joining interactive formats",
+        "suggestion": "Launch a #OneMinuteMeditation challenge",
+        "expectation": "Viral growth rate up 30%"
+      },
+      "communityOps": {
+        "title": "Community Operations",
+        "analysis": "Shares inside groups convert best",
+        "suggestion": "Repost content into relevant groups",
+        "expectation": "Profile visits up 25%"
+      },
+      "writtenImpact": {
+        "title": "Written Impact",
+        "analysis": "Long-form reflective posts keep a steady audience",
+        "suggestion": "Pair videos with 300+ words of reflective copy",
+        "expectation": "Shares up 12%"
+      },
+      "eventBooking": {
+        "title": "Event Booking",
+        "analysis": "The Events feature is underused",
+        "suggestion": "Use Events to announce online group practice sessions",
+        "expectation": "Event participation up 40%"
+      },
+      "visualAesthetics": {
+        "title": "Visual Aesthetics",
+        "analysis": "Grid consistency affects follow conversion",
+        "suggestion": "Keep a unified palette with minimalist layouts",
+        "expectation": "Profile follow conversion up 15%"
+      },
+      "reelsBoost": {
+        "title": "Reels Boost",
+        "analysis": "Reels currently have elevated weight",
+        "suggestion": "Publish highlights under 15 seconds to Reels",
+        "expectation": "Reach up 50%"
+      },
+      "storyInteraction": {
+        "title": "Story Interaction",
+        "analysis": "Story sticker CTR is high",
+        "suggestion": "Use question stickers to collect audience concerns",
+        "expectation": "Private-channel conversion up 20%"
+      },
+      "precisionPush": {
+        "title": "Precision Push",
+        "analysis": "One-to-one replies build the most trust",
+        "suggestion": "Use official account broadcasts for daily Dharma posts",
+        "expectation": "User stickiness up 35%"
+      },
+      "imageTextCards": {
+        "title": "Image + Text Cards",
+        "analysis": "Rich Messages outperform plain text on CTR",
+        "suggestion": "Create custom Zen-style rich message buttons",
+        "expectation": "Website traffic up 25%"
+      },
+      "checkInCampaign": {
+        "title": "Check-In Campaign",
+        "analysis": "Followers respond well to reward feedback loops",
+        "suggestion": "Run a daily check-in to unlock Zen wallpapers",
+        "expectation": "Daily open rate up 18%"
+      }
+    },
+    "aria": {
+      "publishCompositionChart": "Published content composition pie chart",
+      "publishTrendChart": "Publishing trend line chart",
+      "regionDistributionChart": "Audience region distribution pie chart",
+      "growthTrendChart": "Follower growth trend line chart",
+      "activeHourChart": "24-hour activity bar chart",
+      "channelInteractionTrendChart": "Channel interaction trend line chart",
+      "channelTrafficShareChart": "Channel traffic share pie chart"
+    },
+    "ranges": {
+      "7d": "Past 7 days",
+      "28d": "Past 28 days",
+      "60d": "Past 60 days",
+      "custom": "Custom"
+    },
+    "channels": {
+      "all": "All Channels",
+      "youtube": "YouTube",
+      "tiktok": "TikTok",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "line": "Line"
+    },
+    "metrics": {
+      "totalFollowers": "Total Followers",
+      "youtubeViews": "YouTube Views",
+      "tiktokViews": "TikTok Views",
+      "facebookViews": "Facebook Views",
+      "instagramViews": "Instagram Views",
+      "lineClicks": "Line Clicks",
+      "newFollowersMetric": "New Followers",
+      "activeRate": "Active Rate",
+      "likes": "Likes",
+      "comments": "Comments",
+      "shares": "Shares",
+      "interactions": "Interactions",
+      "favorites": "Saves",
+      "forwards": "Forwards",
+      "groupForwards": "Group Forwards",
+      "communities": "Communities",
+      "flat": "Flat"
+    },
+    "table": {
+      "workInfo": "Work Info",
+      "type": "Type",
+      "traffic": "Cross-Network Traffic",
+      "interaction": "Engagement",
+      "primaryChannel": "Primary Channel",
+      "actions": "Actions"
+    },
+    "workTypes": {
+      "zenVideo": "Zen Video",
+      "poster": "Buddhist Poster",
+      "dharmaCard": "Dharma Card",
+      "other": "Other"
+    },
+    "regions": {
+      "china": "China",
+      "malaysia": "Malaysia",
+      "singapore": "Singapore",
+      "unitedStates": "United States",
+      "taiwan": "Taiwan"
+    },
+    "modalMetrics": {
+      "views": "Views",
+      "likes": "Likes",
+      "newFollowers": "New Followers",
+      "plays": "Plays",
+      "clicks": "Clicks",
+      "forwards": "Forwards"
+    },
+    "weekdays": {
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat",
+      "sun": "Sun"
+    },
+    "toasts": {
+      "selectCustomRange": "Please select a custom analytics range",
+      "switchedRange": "Switched to {range}",
+      "refreshedSuggestions": "AI suggestions have been refreshed with the latest data",
+      "reportExported": "Analytics report generated: {fileName}",
+      "reportExportFailed": "Failed to export analytics report. Please try again later"
+    }
+  },
+  "templeActivities": {
+    "routeTitle": "Temple Apps",
+    "detailRouteTitle": "App Details",
+    "pageEyebrow": "Digital Dharma Services & Sacred Connections",
+    "pageTitle": "Temple Apps",
+    "pageSubtitle": "Rework the prototype into one operational page that combines temple navigation, online offerings, ceremony access, physical events, and merit tracking.",
+    "backToList": "Back to app list",
+    "loading": "Loading app details...",
+    "notFound": "The requested app could not be found.",
+    "empty": "No apps are available in this category right now.",
+    "todayCard": {
+      "label": "Current Date",
+      "value": "May 5, 2026"
+    },
+    "sections": {
+      "digitalServices": "Digital Dharma Services",
+      "digitalServicesHint": "Browse navigation, offerings, ceremony access, and daily-practice tools in one place.",
+      "upcomingEvents": "Upcoming Physical Events",
+      "upcomingEventsHint": "Show registered sessions and open seats together for quick scheduling."
+    },
+    "actions": {
+      "viewSchedule": "View Schedule",
+      "enterHall": "Enter Hall",
+      "viewCertificate": "View Certificate"
+    },
+    "filters": {
+      "all": "All",
+      "navigation": "Guide",
+      "donation": "Blessings & Offerings",
+      "puja": "Ceremony Sign-up",
+      "festival": "Buddhist Festivals",
+      "dailyPractice": "Daily Practice"
+    },
+    "categories": {
+      "navigation": "Navigation",
+      "donation": "Donation",
+      "puja": "Puja & Ceremony",
+      "festival": "Festivals",
+      "dailyPractice": "Daily Practice"
+    },
+    "labels": {
+      "source": "Source: ",
+      "publishTime": "Published: ",
+      "location": "Location",
+      "schedule": "Schedule",
+      "contact": "Contact",
+      "notices": "Participation Notes"
+    },
+    "calendar": {
+      "title": "Dharma Calendar",
+      "monthLabel": "May 2026",
+      "weekDays": ["S", "M", "T", "W", "T", "F", "S"],
+      "days": [
+        { "label": "26", "muted": true },
+        { "label": "27", "muted": true },
+        { "label": "28", "muted": true },
+        { "label": "29", "muted": true },
+        { "label": "30", "muted": true },
+        { "label": "1" },
+        { "label": "2" },
+        { "label": "3", "dot": "accent" },
+        { "label": "4" },
+        { "label": "5", "active": true },
+        { "label": "6" },
+        { "label": "7" },
+        { "label": "8", "dot": "primary" },
+        { "label": "9" },
+        { "label": "10" },
+        { "label": "11" },
+        { "label": "12", "dot": "primary" },
+        { "label": "13" },
+        { "label": "14" },
+        { "label": "15", "dot": "primary" },
+        { "label": "16" }
+      ],
+      "moonPhase": "Moon phase: Waxing Gibbous"
+    },
+    "coPractice": {
+      "title": "Online Co-Practice",
+      "subtitle": "Join the rooms that are currently active and practice with the sangha in real time.",
+      "actionText": "Enter Hall",
+      "rooms": [
+        {
+          "status": "Live Now",
+          "title": "Anapanasati Meditation",
+          "meta": "456 participants · 20m elapsed",
+          "live": true
+        },
+        {
+          "status": "Upcoming",
+          "title": "Loving-Kindness Sutta",
+          "meta": "Starts in 45m · 128 waiting"
+        }
+      ]
+    },
+    "meritPanel": {
+      "title": "Merit Records",
+      "totalLabel": "Accumulated Merits",
+      "totalValue": "12,850",
+      "progress": "65%",
+      "nextLevel": "Next Level: Faithful Upasaka",
+      "actionText": "View Certificate",
+      "records": [
+        {
+          "title": "Dana Offering",
+          "date": "May 5, 2026",
+          "value": "+500",
+          "icon": "ph:bowl-food",
+          "tone": "orange"
+        },
+        {
+          "title": "Group Practice",
+          "date": "May 4, 2026",
+          "value": "+200",
+          "icon": "ph:leaf",
+          "tone": "blue"
+        },
+        {
+          "title": "Lamp Offering",
+          "date": "May 2, 2026",
+          "value": "+108",
+          "icon": "ph:lamp",
+          "tone": "gold"
+        }
+      ]
+    },
+    "upcomingEvents": [
+      {
+        "day": "12",
+        "month": "May",
+        "title": "Evening Meditation Retreat",
+        "venue": "Main Meditation Hall",
+        "time": "18:00 - 20:30",
+        "statusLabel": "Status",
+        "statusText": "Registered",
+        "kind": "registered"
+      },
+      {
+        "day": "15",
+        "month": "May",
+        "title": "Wisdom Sangha Gathering",
+        "venue": "Dharma Library",
+        "time": "14:00 - 16:00",
+        "statusLabel": "Seats",
+        "statusText": "12 Left",
+        "kind": "open",
+        "actionText": "Register"
+      }
+    ],
+    "items": {
+      "digital-watprayoon": {
+        "title": "Digital Wat Prayoon",
+        "eyebrow": "Immersive Route",
+        "posterTitle": "Digital\nWat Prayoon",
+        "subtitle": "Walk through the temple campus, architecture stories, and visit guidance in one immersive route.",
+        "meta": "2.4k active",
+        "cta": "Open Prayoon",
+        "summary": "A single navigation layer connects the main hall, meditation spaces, scripture library, and visitor support points for both remote browsing and on-site preparation.",
+        "source": "Temple Digital Services Center",
+        "publishTime": "2026-05-05 09:00",
+        "location": "Online Navigation Hub",
+        "schedule": "Open all day",
+        "contact": "Navigation desk / live support",
+        "paragraphs": [
+          "The digital temple focuses on wayfinding. It combines venue introductions, etiquette notes, and recommended visit paths so first-time guests can understand the space before arriving.",
+          "Each hotspot can show opening hours, audio narration, and ritual reminders, which helps volunteers manage crowd flow during busy festival periods."
+        ],
+        "notices": [
+          "Venue status is updated according to temple operations.",
+          "Group tours should be booked with the service desk at least one day in advance."
+        ]
+      },
+      "rejoice-in-merit": {
+        "title": "Rejoice in Merit",
+        "eyebrow": "Lamp Offering",
+        "posterTitle": "Rejoice in\nMerit",
+        "subtitle": "Complete lamp offerings and dedication entries online so every kind intention can be delivered without delay.",
+        "meta": "Dedications available",
+        "cta": "Offer Merit",
+        "summary": "Lamp offerings, wish entries, and merit records are combined into one calm flow for daily blessings and festival participation.",
+        "source": "Online Merit Hall",
+        "publishTime": "2026-05-06 08:30",
+        "location": "Merit Offering Center",
+        "schedule": "Open all day",
+        "contact": "Merit hall online support",
+        "paragraphs": [
+          "This page keeps lamp offerings, wishes, and dedication targets in a simple flow so supporters can focus on the intention instead of repeated form entry.",
+          "After submission, the record is stored in the user's merit history, which also helps temple staff process offering requests in one place."
+        ],
+        "notices": [
+          "You can review the submitted merit record later in your account.",
+          "Response time may be slightly slower during major festival periods."
+        ]
+      },
+      "digital-temple": {
+        "title": "Digital Temple",
+        "eyebrow": "Temple Overview",
+        "posterTitle": "Digital\nTemple",
+        "subtitle": "Bring temple spaces, service entry points, and visit guidance together in one unified digital temple experience.",
+        "meta": "Accessible across devices",
+        "cta": "Enter Temple",
+        "summary": "This card opens the broader platform hub, giving first-time visitors a clearer starting point before they move into specific services.",
+        "source": "Digital Temple Platform",
+        "publishTime": "2026-05-06 09:10",
+        "location": "Digital Temple Platform",
+        "schedule": "Open all day",
+        "contact": "Platform live support",
+        "paragraphs": [
+          "The Digital Temple entry is meant to be the full platform gateway rather than a single-purpose feature page, making the overall structure easier to understand.",
+          "From there, visitors can continue into tours, offerings, activities, and memorial experiences through one consistent navigation path."
+        ],
+        "notices": [
+          "Some modules may adapt their layout depending on the device you use.",
+          "If the first load is slow, refresh once and reopen the page."
+        ]
+      },
+      "online-puja": {
+        "title": "OnlineLighting",
+        "eyebrow": "Live Ceremony",
+        "posterTitle": "Online\nLighting",
+        "subtitle": "Follow chanting, ceremony flow, and dedication registration through one live Dharma page.",
+        "meta": "Live now · Dedications open",
+        "cta": "Start Lighting",
+        "summary": "The ceremony stream, dedication list, and ritual notices are placed together so followers who cannot attend in person can still participate clearly.",
+        "source": "Ceremony Operations Team",
+        "publishTime": "2026-05-05 06:20",
+        "location": "Main Hall Broadcast Position",
+        "schedule": "Morning service 06:30 / evening service 19:00",
+        "contact": "Ceremony broadcast desk",
+        "paragraphs": [
+          "The live ceremony page supports streaming, ritual explanations, and dedication submission in one view, making it a stable daily entry point for online Dharma services.",
+          "After each session, the stream is archived as playback content while preserving the ceremony summary, offering notes, and the next broadcast reminder."
+        ],
+        "notices": [
+          "Submitted dedication names are organized before the next scheduled ceremony.",
+          "If the stream disconnects, refreshing the page will resume playback."
+        ]
+      },
+      "cloud-worship": {
+        "title": "OnlineBuddhaBathing",
+        "eyebrow": "Flowers & Lamps",
+        "posterTitle": "Online Buddha\nBathing",
+        "subtitle": "Offer flowers, lamps, incense, and merit dedication through a clear digital flow.",
+        "meta": "Merits +50",
+        "cta": "Start Bathing",
+        "summary": "A standardized offering list, dedication fields, and merit receipts make online offering easier to understand while remaining respectful.",
+        "source": "Guest Hall and Merit Office",
+        "publishTime": "2026-05-04 11:30",
+        "location": "Online Merit Hall",
+        "schedule": "Open all day, extended during festival peaks",
+        "contact": "Merit Office duty WeCom",
+        "paragraphs": [
+          "Cloud Worship gathers flower offerings, lamp offerings, freewill giving, and special dedication projects under one structured entry point, then writes the result back into the member's merit history.",
+          "Temple staff can monitor offering peaks, dedication themes, and seasonal demand from the backend, helping physical operations prepare materials and ceremony support."
+        ],
+        "notices": [
+          "Digital receipts are available in the user profile after completion.",
+          "Progress for special merit projects is updated in the monthly public report."
+        ]
+      },
+      "mindfulness-companion": {
+        "title": "DailyKindness",
+        "eyebrow": "Daily Practice",
+        "posterTitle": "Daily\nKindness",
+        "subtitle": "Track meditation, Dharma listening, copying practice, and daily reflection in one rhythm.",
+        "meta": "15-day streak",
+        "cta": "Offer Now",
+        "summary": "Daily routines, reminders, audio sessions, and journals are combined into one panel to help users keep a stable practice cadence.",
+        "source": "Temple Learning Support Team",
+        "publishTime": "2026-05-03 08:15",
+        "location": "Personal Practice Space",
+        "schedule": "Morning and evening reminders can be customized",
+        "contact": "Online learning assistant",
+        "paragraphs": [
+          "The companion is built around the idea that starting should feel easy and consistency should feel natural. Timers, audio, and logs therefore live in one interface.",
+          "Based on streaks, recent ceremonies, and user preference, the page recommends practice content and co-practice times that fit the current rhythm."
+        ],
+        "notices": [
+          "Practice data is private by default and can be shared manually.",
+          "Streak rewards are settled after 23:59 each day."
+        ]
+      },
+      "sacred-festivals": {
+        "title": "BlessingDonation",
+        "eyebrow": "Annual Timeline",
+        "posterTitle": "Blessing\nDonation",
+        "subtitle": "Collect Vesak, bathing-the-Buddha, and temple-only highlights in one seasonal overview.",
+        "meta": "Next: Vesak Day",
+        "cta": "Bless Now",
+        "summary": "A calendar and campaign-card structure keeps festival timing, sign-up entry points, and volunteer coordination aligned in one place.",
+        "source": "Temple Media Center",
+        "publishTime": "2026-05-02 16:40",
+        "location": "Festival Campaign Hub",
+        "schedule": "Updated whenever a new festival notice is released",
+        "contact": "Festival coordination team",
+        "paragraphs": [
+          "The festival page brings together timing, venue arrangement, registration access, and promotion posters, reducing the need to search across multiple chat groups.",
+          "Internally, it also acts as the coordination surface for rehearsal notices, volunteer shifts, and seasonal logistics."
+        ],
+        "notices": [
+          "Major festivals may require advance entry reservations.",
+          "Volunteer rosters and transport reminders are added three days before each event."
+        ]
+      },
+      "dharma-support-fund": {
+        "title": "Meditation",
+        "eyebrow": "Charity Support",
+        "posterTitle": "Meditation",
+        "subtitle": "A dedicated project entrance for renovation, education, and community care with transparent progress notes.",
+        "meta": "Verified secure",
+        "cta": "Enter Meditation",
+        "summary": "Temple renovation, monastic education, and charity care are grouped as clear long-term support programs with public progress tracking.",
+        "source": "Public Welfare Office",
+        "publishTime": "2026-05-01 10:10",
+        "location": "Online Support Center",
+        "schedule": "Open continuously by project cycle",
+        "contact": "Public Welfare Hotline 021-5688-1088",
+        "paragraphs": [
+          "The fund page splits support into temple renovation, sangha education, and community care so ongoing contributors can understand where each project stands.",
+          "Every project keeps execution notes, receipt disclosures, and milestone reviews visible, making long-term giving easier to trust and follow."
+        ],
+        "notices": [
+          "Project briefings are updated monthly.",
+          "If a donation certificate is needed, complete your personal information after submission."
+        ]
+      },
+      "online-memorial-shrine": {
+        "title": "Online Memorial Shrine",
+        "eyebrow": "Memorial Worship",
+        "posterTitle": "Online Memorial\nShrine",
+        "subtitle": "Visit the memorial hall online for tribute prayers, flowers, and remembrance offerings.",
+        "meta": "Open all day",
+        "cta": "Visit Shrine",
+        "summary": "A unified place for memorial worship, online flowers, and remembrance prayers whenever families need it.",
+        "source": "Online Memorial Service Center",
+        "publishTime": "2026-05-06 10:00",
+        "location": "Online Memorial Hall",
+        "schedule": "Open all day",
+        "contact": "Memorial online support",
+        "paragraphs": [
+          "The memorial shrine supports remote tribute, flower offerings, and remembrance notes so families can honor loved ones from anywhere.",
+          "The page also keeps ritual guidance, memorial information, and seasonal reminders together in one calm experience."
+        ],
+        "notices": [
+          "Submitted memorial records can be reviewed later in the user account.",
+          "Peak festival periods may have higher traffic."
+        ]
+      }
+    }
+  },
+  "studioDharmaCard": {
+    "routeTitle": "Dharma Quote Card",
+    "pageTitle": "Dharma Card Generator",
+    "contentLabel": "Content & Assets",
+    "inputPlaceholder": "Enter a sutra quote, practice reflection, or note...",
+    "inputHint": "Tip: short lines work best",
+    "uploadedHint": "Background reference uploaded",
+    "uploadHint": "Click or drag to upload a background reference image",
+    "styleLabel": "Card Style",
+    "aspectRatioLabel": "Aspect Ratio",
+    "generate": "Generate Wisdom",
+    "regenerate": "Regenerate",
+    "historyTitle": "History",
+    "emptyHistory": "No generated records yet",
+    "generating": "Reflecting on the Dharma...",
+    "previewHint": "Click \"Generate Wisdom\" to preview the result",
+    "previewSignature": "AWAKEN",
+    "previewSeal": "Seal",
+    "publishAction": "One-Click Publish",
+    "justGenerated": "Just generated",
+    "justPublished": "Just published",
+    "publishedHistoryTitle": "Published · Dharma Quote Card",
+    "styles": {
+      "han": "Han Zen",
+      "nan": "Theravada Simplicity",
+      "zang": "Tibetan Mystery",
+      "other": "Other Realms"
+    },
+    "defaults": {
+      "cardTitle": "Mind Creates Worlds",
+      "cardDescription": "May a clear mind reveal the realm of freedom.",
+      "emptyDescriptionLine1": "Do not cling to appearances; remain unmoved.",
+      "emptyDescriptionLine2": "All appearances are ultimately empty."
+    },
+    "review": {
+      "title": "AI Content Compliance Review",
+      "checking": "AI is deeply reviewing content compliance",
+      "checkingOpinion": "Reviewing visual elements, copy mood, and Buddhist value alignment across multiple dimensions...",
+      "passedWithFeedback": "Approved + Review Notes",
+      "failedWithFeedback": "Not Approved + Review Notes",
+      "passed": "Approved",
+      "failed": "Not Approved",
+      "passedSubtitle": "The content aligns with Buddhist values and platform publishing rules",
+      "failedSubtitle": "Potential risks or a mismatch with the intended Zen tone were detected",
+      "feedbackLabel": "Review Notes",
+      "timeLabel": "Review Time",
+      "idLabel": "ID",
+      "regenerateContent": "Regenerate Content",
+      "continuePublish": "Continue Publishing",
+      "apiSuccess": "Review API responded successfully: content is suitable for public release.",
+      "apiFailure": "Review API failed: please regenerate or adjust the content.",
+      "passedDetails": {
+        "detail1": "Religious wording is calm and free of extreme or misleading claims.",
+        "detail2": "The image passed copyright and sensitive visual risk checks.",
+        "detail3": "Platform sensitive terms and community guideline checks passed."
+      },
+      "failedDetails": {
+        "detail1": "Some wording may be interpreted as an absolute merit promise.",
+        "detail2": "Regenerate the content and reduce promotional phrasing while keeping the practice insight.",
+        "detail3": "This content will not proceed to one-click publishing for now."
+      }
+    },
+    "publish": {
+      "title": "One-Click Publish",
+      "channelLabel": "Choose Publishing Channels (Multi-select)",
+      "syncLabel": "Publish to all selected platforms at once",
+      "aiTitleLabel": "AI Recommended Titles",
+      "refreshBatch": "Refresh",
+      "customTitle": "Custom Title",
+      "customTitlePlaceholder": "Enter a custom title",
+      "bestTimeLabel": "AI Best Time Suggestion",
+      "coverLabel": "AI Cover Recommendation",
+      "customUpload": "Custom Upload",
+      "bestFrame": "Best Frame",
+      "tagLabel": "AI Recommended Tags (10 smart matches)",
+      "publishHintDefault": "Selected channels and cover settings will be synced before publishing",
+      "requesting": "Calling the publish API...",
+      "submit": "Publish",
+      "retryLater": "Please try again later",
+      "success": "Published successfully: {platforms}; buildId={buildId}",
+      "failure": "Publish failed: {message}",
+      "recommendedTitles": {
+        "title1": "[Zen Mind] In this very moment, clarity appears",
+        "title2": "Today's practice quote: may the heart be like a bright mirror",
+        "title3": "Share calm and kindness through one single card"
+      },
+      "times": {
+        "time1": "Suggested time: Apr 30, 2026 20:30",
+        "time2": "Morning practice: May 1, 2026 07:00",
+        "time3": "Afternoon reflection: May 1, 2026 13:30",
+        "time4": "Evening dedication: May 1, 2026 21:00"
+      },
+      "tags": {
+        "tag1": "#ZenLiving",
+        "tag2": "#DharmaQuote",
+        "tag3": "#InnerPeace",
+        "tag4": "#EasternAesthetics",
+        "tag5": "#DailyPractice",
+        "tag6": "#ShareKindness",
+        "tag7": "#PureMind",
+        "tag8": "#WordsOfWisdom",
+        "tag9": "#BuddhistAesthetics",
+        "tag10": "#ZENDREAM"
+      }
+    }
+  },
+  "studioPoster": {
+    "routeTitle": "Buddhist Poster Generation",
+    "pageTitle": "Poster Setup",
+    "smartComplete": "Smart Complete",
+    "smartCompletePrompt": "A giant Buddha above the clouds, ink-wash mountains, minimal composition, soft golden Buddha light",
+    "promptLabel": "Prompt",
+    "voiceInput": "Voice Input",
+    "listening": "Listening",
+    "voiceFallback": "Voice input is unavailable. Please enter the prompt manually",
+    "promptPlaceholder": "Describe the poster mood you want, for example: a giant Buddha above the clouds, ink-wash style, minimal composition...",
+    "styleLabel": "Style Presets",
+    "aspectRatioLabel": "Aspect Ratio",
+    "generatePreview": "Generate Preview",
+    "regenerate": "Regenerate",
+    "generating": "Reflecting on the Dharma and painting the poster...",
+    "downloadImage": "Download Image",
+    "shareToFeed": "Share to Feed",
+    "publishAction": "One-Click Publish",
+    "historyTitle": "Generation History",
+    "historyItems": {
+      "history1": "Poster Concept A",
+      "history2": "Poster Concept B",
+      "history3": "Poster Concept C"
+    },
+    "justGenerated": "Just generated",
+    "justPublished": "Just published",
+    "publishedHistoryTitle": "Published · Buddhist Poster",
+    "styles": {
+      "ink": "Classic Ink Wash",
+      "mural": "Dunhuang Mural",
+      "modern": "Modern Zen",
+      "fine": "Fine Brush Color"
+    },
+    "promptSuggestions": {
+      "tag1": "Tathagata Form",
+      "tag2": "Ink-Wash Landscape",
+      "tag3": "Fine Brush Color"
+    },
+    "review": {
+      "title": "AI Content Compliance Review",
+      "checking": "AI is deeply reviewing content compliance...",
+      "passedWithFeedback": "Approved + Review Notes",
+      "failedWithFeedback": "Not Approved + Review Notes",
+      "passed": "Approved",
+      "failed": "Not Approved",
+      "feedbackLabel": "Review Notes",
+      "regenerateContent": "Regenerate Content",
+      "continuePublish": "Continue Publishing",
+      "apiSuccess": "Review API responded successfully: the poster is suitable for public release.",
+      "apiFailure": "Review API failed: please regenerate or adjust the poster.",
+      "passedDetails": {
+        "detail1": "The Buddha image and religious symbols are presented respectfully with no improper alteration.",
+        "detail2": "No sensitive visual elements or copyright risks were detected.",
+        "detail3": "Platform rules, title semantics, and visual safety checks passed."
+      },
+      "failedDetails": {
+        "detail1": "Some local visual elements may cause misreading of religious symbols.",
+        "detail2": "The prompt includes overly promotional wording. Regeneration is recommended.",
+        "detail3": "This poster will not enter the one-click publishing flow for now."
+      }
+    },
+    "publish": {
+      "title": "One-Click Publish",
+      "channelLabel": "Choose Publishing Channels (Multi-select)",
+      "syncLabel": "Publish to all selected platforms",
+      "aiTitleLabel": "AI Recommended Titles",
+      "refreshBatch": "Refresh",
+      "customTitle": "Custom Title",
+      "customTitlePlaceholder": "Enter a custom title",
+      "bestTimeLabel": "AI Best Publishing Time",
+      "coverLabel": "AI Cover Recommendation",
+      "customUpload": "Custom Upload",
+      "bestFrame": "Best Frame",
+      "tagLabel": "AI Recommended Tags (10 smart matches)",
+      "defaultHint": "The result will be saved to generation history after publishing",
+      "requesting": "Calling the publish API...",
+      "submit": "Publish",
+      "retryLater": "Please try again later",
+      "success": "Published successfully: {platforms}; buildId={buildId}",
+      "failure": "Publish failed: {message}",
+      "recommendedTitles": {
+        "title1": "[Buddha Light Poster] May this moment settle and reveal the pure mind",
+        "title2": "One poster that conveys the beauty of Eastern Zen",
+        "title3": "Ink-wash Buddha light carrying compassion and clarity"
+      },
+      "times": {
+        "time1": "Suggested time: Apr 30, 2026 20:30",
+        "time2": "Morning practice slot: May 1, 2026 06:45",
+        "time3": "Midday browsing peak: May 1, 2026 12:20",
+        "time4": "Evening quiet-mind slot: May 1, 2026 21:10"
+      },
+      "tags": {
+        "tag1": "#BuddhistPoster",
+        "tag2": "#ZenAesthetics",
+        "tag3": "#InkLandscape",
+        "tag4": "#Practice",
+        "tag5": "#BuddhaLight",
+        "tag6": "#EasternVisuals",
+        "tag7": "#PureMind",
+        "tag8": "#TempleAesthetics",
+        "tag9": "#Compassion",
+        "tag10": "#ZENDREAM"
+      }
+    }
+  },
+  "studioZenVideo": {
+    "routeTitle": "Zen Video Generation",
+    "pageTitle": "Zen Video Generation",
+    "headerDate": "Apr 30, 2026",
+    "headerAvatar": "Z",
+    "headerAuthor": "Master Huineng",
+    "descriptionLabel": "Video Description",
+    "descriptionLimit": "Up to 500 characters",
+    "descriptionPlaceholder": "Describe the Zen scene you want to generate, for example: a white crane glides low over a misty lake, with an ancient pagoda faintly visible in the distance...",
+    "referenceLabel": "Reference Image or Video (Optional)",
+    "uploadHint": "Drag files here or click to choose",
+    "styleLabel": "Style Presets",
+    "aspectRatioLabel": "Aspect Ratio",
+    "generateAction": "Generate Zen Visual Now",
+    "visionLink": "Learn About the Platform Vision",
+    "previewHint": "Configure the settings and click \"Generate Now\"",
+    "generating": "Refining the Zen spirit...",
+    "regenerate": "Regenerate",
+    "viewHistory": "View History",
+    "publishAction": "One-Click Publish",
+    "historyTitle": "Generation History for This Session",
+    "emptyHistory": "No records yet",
+    "historyCount": "{count} record | {count} records",
+    "publishedHistoryTitle": "Published · Zen Video",
+    "styles": {
+      "ink": "Classic Ink Wash",
+      "dunhuang": "Dunhuang Mural",
+      "modern": "Modern Zen",
+      "gongbi": "Fine Brush Color"
+    },
+    "review": {
+      "title": "AI Content Compliance Review",
+      "checking": "AI is deeply reviewing content compliance...",
+      "passedWithFeedback": "Approved + Review Notes",
+      "failedWithFeedback": "Not Approved + Review Notes",
+      "passed": "Approved",
+      "failed": "Not Approved",
+      "feedbackLabel": "Review Notes",
+      "regenerateContent": "Regenerate Content",
+      "continuePublish": "Continue Publishing",
+      "apiSuccess": "Review API responded successfully: the video is suitable for public release.",
+      "apiFailure": "Review API failed: please regenerate or adjust the video.",
+      "passedDetails": {
+        "detail1": "The pacing is calm and the religious expression is compliant.",
+        "detail2": "Music, assets, and subtitles passed copyright checks.",
+        "detail3": "Platform policy and sensitive-content checks passed."
+      },
+      "failedDetails": {
+        "detail1": "The video contains a combination of religious symbols that may be misread.",
+        "detail2": "Music or voice-over copyright risks need to be avoided.",
+        "detail3": "This video will not enter the one-click publish flow for now."
+      }
+    },
+    "publish": {
+      "title": "One-Click Publish",
+      "channelLabel": "Choose Publishing Channels (Multi-select)",
+      "syncLabel": "Sync publish to all selected platforms",
+      "aiTitleLabel": "AI Recommended Titles",
+      "refreshBatch": "Refresh",
+      "customTitle": "Custom Title",
+      "customTitlePlaceholder": "Enter a custom title",
+      "bestTimeLabel": "AI Best Publishing Time Suggestion",
+      "coverLabel": "AI Cover Recommendation",
+      "customUpload": "Custom Upload",
+      "bestFrame": "Best Frame",
+      "tagLabel": "AI Recommended Tags (10 smart matches)",
+      "defaultHint": "The publish result will be saved to history",
+      "requesting": "Calling the publish API...",
+      "submit": "Publish",
+      "retryLater": "Please try again later",
+      "success": "Published successfully: {platforms}; buildId={buildId}",
+      "failure": "Publish failed: {message}",
+      "recommendedTitles": {
+        "title1": "[Zen Motion] An Eastern visual journey that slows the heart down",
+        "title2": "Hear the inner echo through ink-wash light and shadow",
+        "title3": "A three-minute Zen meditation visual to quiet the present moment"
+      },
+      "times": {
+        "time1": "Suggested time: Apr 30, 2026 20:30",
+        "time2": "Tomorrow morning: May 1, 2026 07:30",
+        "time3": "Midday meditation: May 1, 2026 12:15",
+        "time4": "Weekend evening lesson: May 2, 2026 21:00"
+      },
+      "tags": {
+        "tag1": "#ZenVideo",
+        "tag2": "#EasternAesthetics",
+        "tag3": "#Stillness",
+        "tag4": "#Practice",
+        "tag5": "#MeditationGuide",
+        "tag6": "#InkVisuals",
+        "tag7": "#Ethereal",
+        "tag8": "#TempleBell",
+        "tag9": "#HealingShortFilm",
+        "tag10": "#ZENDREAM"
+      }
+    }
+  },
+  "studioShortVideoSlice": {
+    "routeTitle": "Smart Short Video Slicing",
+    "pageTitle": "Smart Short Video Slicing",
+    "uploadLabel": "Upload Video Asset",
+    "uploadHint": "Drag the video here or click to choose",
+    "uploadFormatHint": "Supports MP4, MOV (max 500MB)",
+    "platformLabel": "Target Platforms (Multi-select)",
+    "durationLabel": "Clip Duration",
+    "customLabel": "Custom:",
+    "secondsPlaceholder": "sec",
+    "generateAction": "Identify Highlight Segments",
+    "emptyHint": "Upload a video and configure parameters to start smart slicing",
+    "loadingTitle": "AI is deeply learning the mood of the video",
+    "loadingTimeHint": "Estimated time: 5-10 seconds. Please wait",
+    "resultTitle": "Smart slicing is complete. 4 highlight clips generated",
+    "regenerate": "Regenerate",
+    "clipLabel": "Video Clip",
+    "suitablePlatformsLabel": "Best Platforms",
+    "previewAlt": "Video preview: {title}",
+    "aiScoreLabel": "Overall AI Score",
+    "highlightScoreLabel": "Highlight Potential",
+    "platformFitLabel": "Platform Fit",
+    "scoreUnit": "pts",
+    "scoreSummaryLabel": "Scoring Notes: ",
+    "publishAction": "One-Click Publish",
+    "warningUploadFirst": "Upload a video asset before generating smart slices.",
+    "noPlatformSelected": "No platform selected",
+    "loadingSteps": {
+      "step1": "Analyze keyframes and scene metadata",
+      "step2": "Identify highlights and Zen-expression moments",
+      "step3": "Classify content and score multi-platform suitability"
+    },
+    "review": {
+      "title": "AI Content Compliance Review",
+      "checking": "AI is deeply reviewing content compliance...",
+      "passedWithFeedback": "Approved + Review Notes",
+      "failedWithFeedback": "Not Approved + Review Notes",
+      "passed": "Approved",
+      "failed": "Not Approved",
+      "feedbackLabel": "Review Notes",
+      "regenerateContent": "Regenerate Content",
+      "continuePublish": "Continue Publishing",
+      "apiSuccess": "Review API responded successfully: the clip is suitable for public release.",
+      "apiFailure": "Review API failed: please regenerate or adjust the clip.",
+      "passedDetails": {
+        "detail1": "The video frames and subtitle meaning are aligned.",
+        "detail2": "Highlight content passed sensitive-expression and copyright checks.",
+        "detail3": "Target platform fit and community guideline checks passed."
+      },
+      "failedDetails": {
+        "detail1": "Some subtitle semantics may be taken out of context.",
+        "detail2": "Clip pacing shows minor platform-compliance risk.",
+        "detail3": "This slice will not enter the one-click publish flow for now."
+      }
+    },
+    "publish": {
+      "title": "One-Click Publish",
+      "channelLabel": "Choose Publishing Channels (Multi-select)",
+      "syncLabel": "Publish to all selected platforms",
+      "aiTitleLabel": "AI Recommended Titles",
+      "refreshBatch": "Refresh",
+      "customTitle": "Custom Title",
+      "customTitlePlaceholder": "Enter a custom title",
+      "bestTimeLabel": "AI Best Publishing Time",
+      "coverLabel": "AI Cover Recommendation",
+      "customUpload": "Custom Upload",
+      "bestFrame": "Best Frame",
+      "tagLabel": "AI Recommended Tags (10 smart matches)",
+      "defaultHint": "Publish to the selected platforms in sync",
+      "requesting": "Calling the publish API...",
+      "submit": "Publish",
+      "retryLater": "Please try again later",
+      "success": "Published successfully: {platforms}; buildId={buildId}",
+      "failure": "Publish failed: {message}",
+      "recommendedTitles": {
+        "title1": "Bell and tea smoke: a visual that helps you settle down",
+        "title2": "Fifteen seconds of highlight: leave the Zen in the present",
+        "title3": "A mindful scene from temple morning light"
+      },
+      "times": {
+        "time1": "Suggested time: Apr 30, 2026 20:30",
+        "time2": "Prime short-video slot: May 1, 2026 19:45",
+        "time3": "Morning reach: May 1, 2026 08:10",
+        "time4": "Weekend peak: May 2, 2026 20:00"
+      },
+      "tags": {
+        "tag1": "#ZenLife",
+        "tag2": "#ShortVideo",
+        "tag3": "#InnerPeace",
+        "tag4": "#TeaCeremony",
+        "tag5": "#Practice",
+        "tag6": "#HighlightClip",
+        "tag7": "#EasternAesthetics",
+        "tag8": "#Stillness",
+        "tag9": "#BuddhistContent",
+        "tag10": "#ZENDREAM"
+      }
+    }
+  },
+  "user": {
+    "name": "Juewu Practitioner",
+    "practiceDays": "524 days in practice",
+    "initial": "J"
+  },
+  "profile": {
+    "title": "Profile",
+    "subtitle": "Manage profile details, notifications, social authorization, and account security",
+    "lastSync": "Last synced: {date}",
+    "editProfile": "Edit Profile",
+    "works": "Works",
+    "likes": "Likes",
+    "following": "Following",
+    "messages": "Message Center",
+    "markAllRead": "Mark all read",
+    "emptyMessages": "No new messages",
+    "socialBinding": "Social Accounts",
+    "accountManagement": "Account Management",
+    "loginAccount": "Login Account",
+    "practiceDays": "Practice Days",
+    "channelAuth": "Channel Auth",
+    "platformCount": "{count} platforms",
+    "securitySettings": "Security Settings",
+    "logoutCurrent": "Sign Out",
+    "editModalTitle": "Edit Profile",
+    "nickname": "Nickname",
+    "contact": "Contact (Email / Phone)",
+    "bio": "Bio",
+    "nicknamePlaceholder": "Enter nickname",
+    "contactPlaceholder": "Enter contact information",
+    "bioPlaceholder": "Share your Zen life with the world...",
+    "nameError": "Nickname is required and must be 2-20 characters",
+    "contactError": "Please enter valid contact information",
+    "avatarHint": "Click to change avatar\nJPG and PNG supported",
+    "dropHint": "Or drag an image here",
+    "avatarZoom": "Avatar size",
+    "avatarCropTitle": "Adjust Avatar",
+    "avatarCropHint": "Drag the avatar to choose the visible area",
+    "changePhoto": "Change Photo",
+    "resetCrop": "Reset Crop",
+    "saveAvatar": "Save Avatar",
+    "saveProfile": "Save Profile",
+    "bindTitle": "Connect {platform}",
+    "accountId": "Account Name / ID",
+    "accountIdPlaceholder": "Enter your social account name",
+    "authNote": "Authorization note: after binding, ZENDREAM can synchronize Zen videos and visual content to this platform. We protect your privacy and will not access private messages or friend lists without authorization.",
+    "confirmBind": "Authorize and Bind",
+    "authorizing": "Authorizing...",
+    "unbind": "Unbind",
+    "bindNow": "Bind",
+    "bound": "Connected",
+    "unbound": "Not connected",
+    "unbindTitle": "Unbind this account?",
+    "unbindDesc": "After unbinding, you will no longer be able to publish to {platform} from ZENDREAM. You can bind it again anytime.",
+    "confirmUnbind": "Confirm Unbind",
+    "logoutTitle": "Sign out?",
+    "logoutDesc": "After signing out, AI creation features will be unavailable. Your practice data will remain safe.",
+    "confirmLogout": "Sign Out",
+    "defaultBio": "Where the heart has a peach-blossom spring, every place is cloud and water.",
+    "themes": {
+      "morning": "Morning: Light Zen",
+      "evening": "Evening: Quiet Night",
+      "auto": "Desktop: Follow System"
+    },
+    "messagesData": {
+      "generatedTitle": "AI video generated",
+      "generatedContent": "Your Diamond Sutra atmosphere video is ready. View and publish it from My Creations.",
+      "generatedTime": "10 min ago",
+      "publishedTitle": "Published successfully",
+      "publishedContent": "The Zen Life short video was synced to TikTok and YouTube.",
+      "publishedTime": "2 hours ago",
+      "updateTitle": "Platform update",
+      "updateContent": "ZENDREAM v2.0 is live with a new 3D Buddha rendering engine.",
+      "updateTime": "Yesterday"
+    },
+    "toast": {
+      "languageChanged": "Language switched to {language}",
+      "themeChanged": "{theme} enabled",
+      "profileSaved": "Profile updated successfully",
+      "avatarLoaded": "Avatar loaded. Save profile to apply it",
+      "avatarUpdated": "Avatar updated",
+      "avatarReset": "Default avatar restored",
+      "allRead": "All messages marked as read",
+      "messagesCleared": "Messages cleared",
+      "messageDeleted": "Message deleted",
+      "accountRequired": "Please enter an account name",
+      "bindSuccess": "Authorization successful. {platform} is now connected",
+      "unbindSuccess": "{platform} has been unbound",
+      "securitySynced": "Security settings synced",
+      "logout": "Signed out safely"
+    }
+  },
+  "vision": {
+    "title": "Platform Vision",
+    "missionTag": "Our Mission",
+    "headline": "Sharing Buddhist culture through AI\nBuilding a new intelligent service ecosystem for the Buddhist sector",
+    "missionText": "ZENDREAM uses frontier AI to transform profound Buddhist teachings and aesthetics into digital forms that modern audiences can understand and share. We believe technology should be a bridge to inner calm, not a barrier to practice.",
+    "fusionTitle": "One-Click Dharma Operations",
+    "fusionDigital": "AI Buddhist Creation | Zero Barrier to Creation",
+    "fusionDigitalText": "Remove the barrier to content creation. With just a text prompt, AI can rapidly generate high-definition Buddhist images and short videos. Every practitioner can easily create high-quality Buddhist content and let wisdom spread beyond technical limits.",
+    "fusionImmersive": "AI Omnichannel Growth | Zero Distance to Karmic Connections",
+    "fusionImmersiveText": "Support one-click distribution across the entire web, powered by AI-driven targeting and automated interaction. Build a digital ecosystem of karmic connections from precise reach to deep engagement and long-term continuity.",
+    "fusionMindful": "Temple SaaS | Zero Burden for Temple Management",
+    "fusionMindfulText": "Reshape temple service and management through digitalization with a one-stop SaaS platform covering smart guides, online offerings, ceremony registration, daily good deeds, and more. Support unified control, rapid deployment, and custom revisions to greatly reduce development costs and accelerate full-process digital temple operations.",
+    "fusionImageAlt": "A visual scene showing the fusion of Buddhism and technology",
+    "teamTitle": "Team",
+    "teamSubtitle": "The Guardians of ZENDREAM",
+    "techTitle": "Technical Architecture",
+    "techHint": "Click an architecture layer to view its core capabilities",
+    "roadmapTitle": "Future Roadmap",
+    "roadmapSubtitle": "Journey to the Infinite",
+    "footerText": "May all beings gain wisdom and enter Zen.",
+    "backHome": "Back to Studio",
+    "teamMembers": {
+      "founder": {
+        "name": "Engineer Xuanzang",
+        "role": "Chief Architect / Practitioner",
+        "desc": "A former Silicon Valley AI specialist now focused on the digitalization of Buddhist studies."
+      },
+      "designer": {
+        "name": "Designer Miaoyin",
+        "role": "Creative Director / Artist",
+        "desc": "Specialized in blending traditional Eastern fine-line painting with contemporary minimalist aesthetics."
+      },
+      "scholar": {
+        "name": "Dr. Huiyuan",
+        "role": "Chief Buddhist Advisor / Professor",
+        "desc": "Ensures AI-generated content remains rigorous and aligned with Buddhist values."
+      }
+    },
+    "techItems": {
+      "zenLlm": {
+        "title": "Zen-Fine-Tuned LLM",
+        "desc": "Fine-tuned on tens of millions of Buddhist scriptures and Buddhist art assets to deeply understand concepts like causality and impermanence.",
+        "detail": "Handles scripture understanding, Buddhist semantic translation, and content framing so the AI grasps context and religious boundaries before generating outputs."
+      },
+      "multimodalEngine": {
+        "title": "Multi-modal Engine",
+        "desc": "Combines Stable Diffusion and Sora capabilities to transform text into high-quality Zen visual experiences.",
+        "detail": "Coordinates image, video, audio, and copy generation in one pipeline, enabling one-click production from a single Dharma phrase to a full cross-platform media pack."
+      },
+      "zenGuard": {
+        "title": "Zen-Guard Compliance System",
+        "desc": "A proprietary moderation model that ensures all generated content follows religious policy and ethical standards.",
+        "detail": "Provides multiple review passes before generation, editing, and publishing, covering doctrinal rigor, platform compliance, and sensitive-expression risks."
+      }
+    },
+    "roadmapItems": {
+      "vrMeditationSpace": {
+        "title": "Launch of the VR Meditation Space",
+        "desc": "Supports panoramic immersive meditation and prayer-flag motion simulation.",
+        "detail": "Builds an online meditation environment with 3D scenes, spatial audio, and AI guides, allowing practitioners to join shared practice across distances."
+      },
+      "globalMonasticCommunity": {
+        "title": "Global Digital Sangha Community",
+        "desc": "Establish a blockchain-based system for co-creation and content rights verification.",
+        "detail": "Connects temples, creators, and followers into a traceable collaboration network for digital Dharma offerings."
+      },
+      "generalZenAi": {
+        "title": "General-Purpose Zen AI",
+        "desc": "AI will be able to engage in deep scripture dialogue and personalized practice guidance.",
+        "detail": "Offers long-term companion-style support for individual practice paths, including scripture Q&A, practice reminders, and stage-based insights."
+      }
+    }
+  }
+}

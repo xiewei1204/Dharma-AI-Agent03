@@ -1,0 +1,1949 @@
+{
+  "studioHome": {
+    "slogan": "心生万象 · 智绘佛境",
+    "desc": "连接传统智慧与数智创作，开创跨时空数字佛学新境域",
+    "visionBtn": "了解平台愿景",
+    "footerCopyright": "2026 Dharma AI-Agent",
+    "dharmaCardTitle": "卡片生成",
+    "dharmaCardDesc": "",
+    "posterTitle": "海报生成",
+    "posterDesc": "",
+    "zenVideoTitle": "视频生成",
+    "zenVideoDesc": "",
+    "shortVideoTitle": "视频快切",
+    "shortVideoDesc": ""
+  },
+  "app": {
+    "name": "佛教",
+    "subtitle": "AI-Agent"
+  },
+  "common": {
+    "date": "2026年04月30日",
+    "lunarDate": "农历三月十四",
+    "back": "返回",
+    "cancel": "取消",
+    "confirm": "确认",
+    "edit": "编辑",
+    "save": "保存",
+    "delete": "删除",
+    "clear": "清空"
+  },
+  "nav": {
+    "studio": "AI创作",
+    "inspiration": "灵感广场",
+    "creations": "我的创作",
+    "audience": "互动关怀",
+    "analytics": "数据统计",
+    "templeActivities": "寺庙应用",
+    "profile": "个人中心",
+    "vision": "平台愿景"
+  },
+  "topbar": {
+    "status": "今日创作气韵平稳",
+    "startCreate": "开始创作"
+  },
+  "inspiration": {
+    "routeTitle": "灵感广场",
+    "pageTitle": "灵感广场",
+    "pageSubtitle": "",
+    "closeDetail": "关闭详情",
+    "generatedAt": "生成于",
+    "filters": {
+      "all": "全部",
+      "card": "卡片",
+      "poster": "海报",
+      "shortVideo": "短片",
+      "searchPlaceholder": "搜索标题、作者或提示词"
+    },
+    "detail": {
+      "promptLabel": "作品提示词",
+      "styleLabel": "风格",
+      "aspectLabel": "比例",
+      "workshopLabel": "对应工坊",
+      "makeSame": "做同款",
+      "useAsReference": "用作参考图"
+    },
+    "modules": {
+      "poster": "佛教海报生成",
+      "zenVideo": "禅意视频生成",
+      "shortVideoSlice": "短视频智能切片",
+      "dharmaCard": "佛语金句卡片"
+    },
+    "cards": {
+      "item1": { "avatar": "禅", "author": "禅境大师", "title": "夕阳下的清迈素贴寺" },
+      "item2": { "avatar": "妙", "author": "妙音小筑", "title": "僧人祈福老人" },
+      "item3": { "avatar": "清", "author": "清心馆", "title": "年轻如来佛祖" },
+      "item4": { "avatar": "法", "author": "法喜居士", "title": "泰国幸福生活" },
+      "item5": { "avatar": "步", "author": "步步生莲", "title": "超现实佛祖山水" },
+      "item6": { "avatar": "闻", "author": "闻钟社", "title": "南传寺院线稿" },
+      "item7": { "avatar": "云", "author": "云山居士", "title": "赛博朋克佛陀" },
+      "item8": { "avatar": "禅", "author": "禅心社", "title": "电音氛围短片" },
+      "item9": { "avatar": "妙", "author": "妙音小筑", "title": "灵魂五蕴投射" },
+      "item10": { "avatar": "清", "author": "清心馆", "title": "小和尚悟善" },
+      "item11": { "avatar": "法", "author": "法喜居士", "title": "一花一世界" },
+      "item12": { "avatar": "步", "author": "步步生莲", "title": "纳米孔雀翎" }
+    }
+  },
+  "creations": {
+    "routeTitle": "我的创作",
+    "pageTitle": "我的创作",
+    "pageSubtitle": "在这里管理您的所有禅意 AI 艺术作品",
+    "empty": "暂无符合条件的作品",
+    "views": "浏览",
+    "summary": {
+      "totalWorks": "总计作品",
+      "totalViews": "总浏览量",
+      "totalLikes": "获赞总数",
+      "published": "已发布",
+      "thisWeek": "本周",
+      "vsPrevious": "环比",
+      "engagementRate": "互动率",
+      "publishRate": "发布率"
+    },
+    "filters": {
+      "searchPlaceholder": "搜索作品标题或描述",
+      "type": "类型",
+      "status": "状态",
+      "all": "全部",
+      "typeSummary": "卡片 / 海报 / 短视频",
+      "selectedCount": "{count} 项"
+    },
+    "types": {
+      "dharmaCard": "卡片",
+      "poster": "海报",
+      "zenVideo": "短视频",
+      "shortVideoSlice": "短视频"
+    },
+    "status": {
+      "published": "已发布",
+      "unpublished": "未发布"
+    },
+    "card": {
+      "pending": "待发布",
+      "goPublish": "去发布",
+      "republish": "再发布",
+      "continueEdit": "继续编辑",
+      "viewDetails": "查看详情",
+      "views": "浏览"
+    },
+    "detail": {
+      "title": "作品详情",
+      "close": "关闭详情",
+      "createdAt": "创建于",
+      "workType": "作品类型",
+      "ratio": "画面比例",
+      "publishMetrics": "发布渠道与传播数据",
+      "publishedAgo": "发布于 2小时前",
+      "promptLabel": "生成提示词",
+      "copyLink": "复制分享链接",
+      "deleteWork": "删除作品",
+      "continueEdit": "继续编辑",
+      "republish": "再发布"
+    },
+    "works": {
+      "item0": { "title": "晨钟偈语卡" },
+      "item1": { "title": "泰式禅意油画" },
+      "item2": { "title": "排队化缘禅院" },
+      "item3": { "title": "曼谷水上市场" },
+      "item4": { "title": "赛博禅心" },
+      "item5": { "title": "数字佛国" }
+    },
+    "review": {
+      "title": "AI内容合规审核",
+      "checkingTitle": "审核中",
+      "passed": "审核通过",
+      "failed": "审核未通过",
+      "checkingSubtitle": "AI 正在进行全方位内容合规性审核",
+      "passedSubtitle": "内容符合佛教价值观及各平台发布规范",
+      "failedSubtitle": "发现潜在风险，请修改后再发布",
+      "scoreLabel": "合规评分",
+      "conclusionLabel": "审核结论",
+      "detailsLabel": "详细建议",
+      "conclusionChecking": "正在评估",
+      "conclusionPassed": "推荐发布",
+      "conclusionFailed": "存在风险",
+      "commentsChecking": "正在分析内容是否符合佛教禅意主题、视觉质量评估、版权风险扫描及各平台规范审核...",
+      "commentsPassed": "内容合规性：构图严谨，符合禅意主题。\n视觉质量：高清无噪点，色调温润。\n版权风险：AI 原创生成，无明显侵权风险。\n平台规范：符合 YouTube / Facebook / TikTok / Line / Instagram 发布标准。",
+      "commentsFailed": "图像局部存在轻微伪影，建议重新生成。\n标题或背景纹样存在潜在平台误判风险，建议回退修改。",
+      "passedAction": "审核通过，进入发布页",
+      "backToEdit": "回退修改内容"
+    }
+  },
+  "creationsPublish": {
+    "routeTitle": "一键发布",
+    "backToCreations": "返回我的创作",
+    "pageTitle": "一键发布",
+    "pageSubtitle": "为禅意作品生成标题、标签、封面并同步全平台",
+    "previewLabel": "AI 生成封面与标题预览",
+    "channelLabel": "选择发布渠道",
+    "channelHint": "已自动同步已绑定账号",
+    "aiTitleLabel": "AI推荐标题",
+    "refreshBatch": "换一批",
+    "tagLabel": "标签推荐",
+    "customTitlePlaceholder": "也可以输入自定义标题",
+    "customTagPlaceholder": "输入自定义标签",
+    "add": "添加",
+    "coverLabel": "封面推荐",
+    "refreshCover": "刷新封面",
+    "uploadCustomCover": "上传自定义封面",
+    "bestTimeLabel": "AI最佳发布时间建议",
+    "bestTimeSuggestion": "建议发布：{date} {time}",
+    "syncLabel": "同步发布到选中的所有平台",
+    "confirmPublish": "确认发布",
+    "currentDate": "当前日期：{date}",
+    "channelJoiner": "、",
+    "titlePool": {
+      "title1": "【禅心】在这一盏茶中，看见全世界的宁静",
+      "title2": "菩提树下：寻找内心最深处的平和",
+      "title3": "生活本无事，庸人自扰之：一段让你静下来的影像",
+      "title4": "一花一世界，一叶一菩提：视觉的洗礼",
+      "title5": "修行不是为了遇见佛，而是为了遇见更好的自己"
+    },
+    "tags": {
+      "tag1": "#禅修",
+      "tag2": "#宁静",
+      "tag3": "#佛教美学",
+      "tag4": "#正念",
+      "tag5": "#传统文化",
+      "tag6": "#心灵成长"
+    },
+    "publishTimes": {
+      "time1": {
+        "label": "今日 20:30 (当前推荐 - 流量高峰)",
+        "reason": "根据该平台历史数据与佛教信众活跃规律，当前时段发布可显著提升 45% 的互动率。"
+      },
+      "time2": {
+        "label": "明日 08:00 (早课时段 - 高粘性)",
+        "reason": "晨起诵经时段，用户心境平和，对法句内容接受度最高。"
+      },
+      "time3": {
+        "label": "明日 12:30 (午休灵感 - 碎片时间)",
+        "reason": "午间碎片化休息时间，禅意美学内容能提供心灵慰藉。"
+      },
+      "time4": {
+        "label": "明日 21:00 (睡前冥想 - 深度沉淀)",
+        "reason": "睡前冥想时段适合沉静内容，收藏和转发意愿更高。"
+      }
+    },
+    "review": {
+      "title": "AI智能发布审核",
+      "checkingTitle": "审核中",
+      "passed": "审核通过",
+      "failed": "审核未通过",
+      "checkingSubtitle": "AI 正在进行全方位合规审核",
+      "passedSubtitle": "内容符合佛教价值观及各平台发布规范",
+      "failedSubtitle": "存在版权或平台规则风险",
+      "scoreLabel": "合规评分",
+      "conclusionLabel": "审核结论",
+      "detailsLabel": "详细建议",
+      "conclusionChecking": "正在评估",
+      "conclusionPassed": "推荐发布",
+      "conclusionFailed": "存在风险",
+      "commentsChecking": "正在对视觉元素、图像质量、版权风险、佛教价值观及平台规范进行多维扫描分析...",
+      "commentsPassed": "内容合规性：构图严谨，完全符合禅意主题。\n视觉质量：高清无噪点，色调温润。\n版权风险：所有元素均为 AI 原创生成，无侵权风险。\n平台规范：符合主流平台内容审查标准。",
+      "commentsFailed": "图像质量：背景部分存在轻微伪影，建议重新生成。\n版权风险：背景纹样与已知作品存在相似风险，建议调整。\n平台规范：标题表达建议进一步柔化。",
+      "passAction": "通过并继续发布",
+      "backAction": "回退修改内容"
+    },
+    "confirm": {
+      "title": "再次确认发布",
+      "subtitle": "作品将发布到以下平台，请确认后开始同步发布。",
+      "publishTitle": "发布标题",
+      "platforms": "发布平台",
+      "scheduleTime": "计划发布时间：{date} {time}",
+      "confirm": "确认发布"
+    },
+    "success": {
+      "title": "发布成功",
+      "message": "作品已同步发布到 {platforms}，可回到我的创作查看传播数据。"
+    }
+  },
+  "audience": {
+    "routeTitle": "互动关怀",
+    "automationRouteTitle": "自动化配置",
+    "pageTitle": "AI引流&信众关怀",
+    "pageSubtitle": "弘法利生，建立与全球信众的深层连接",
+    "tabs": { "sync": "信众数据同步", "tag": "标签分类", "push": "推送管理", "bot": "AI 小助手" },
+    "sync": {
+      "syncing": "同步中...",
+      "syncNow": "立即同步全平台数据",
+      "filters": {
+        "channel": "来源渠道:",
+        "gender": "性别:",
+        "syncTime": "同步时间:",
+        "allChannels": "全部渠道",
+        "genders": { "all": "全部", "male": "男", "female": "女", "unknown": "未知" }
+      },
+      "metrics": {
+        "totalAudience": "全平台信众",
+        "newSyncedToday": "今日新增同步",
+        "pendingTagging": "待标签分类",
+        "reachable": "可批量触达",
+        "vsYesterday": "较昨日",
+        "fiveChannels": "5 个渠道",
+        "aiSuggestionAvailable": "AI 建议可用",
+        "activeAudience": "活跃信众"
+      },
+      "table": {
+        "userId": "用户ID",
+        "username": "用户名",
+        "ageGender": "年龄/性别",
+        "contact": "联系方式",
+        "channel": "来源渠道",
+        "syncTime": "同步时间",
+        "tag": "标签",
+        "actions": "操作",
+        "detail": "详情",
+        "summary": "显示 1-{shown} 条，共 {total} 条记录；已选择 {selected} 人"
+      },
+      "detail": {
+        "title": "信众详细资料",
+        "defaultPrivateMessage": "阿弥陀佛，同修，愿您今日法喜充满。五月共修活动已开放报名，欢迎随喜参加。",
+        "fields": {
+          "ageGender": "年龄 / 性别:",
+          "ageGenderValue": "{age}岁 / {gender}",
+          "contact": "联系方式:",
+          "channel": "来源渠道:",
+          "syncTime": "同步时间:",
+          "userTags": "用户标签",
+          "note": "互动备注",
+          "history": "互动历史（最近 30 天）",
+          "privateMessage": "私信内容"
+        },
+        "actions": {
+          "close": "关闭",
+          "sendPrivateMessage": "发送私信"
+        }
+      },
+      "users": {
+        "item1": { "name": "妙音同修" },
+        "item2": { "name": "清净行者" },
+        "item3": { "name": "悟道小沙弥" }
+      },
+      "batchTag": {
+        "button": "批量标签",
+        "title": "批量管理信众标签",
+        "subtitle": "支持信众数据导入导出，并可对选中信众批量贴标或移除标签",
+        "selectedCount": "当前选择：{count} 名信众",
+        "exportAudience": "导出信众",
+        "importAudience": "导入信众",
+        "operationType": "操作类型",
+        "addModeStatus": "正在进行：批量新增",
+        "removeModeStatus": "正在进行：批量移除",
+        "addTags": "批量添加标签",
+        "removeTags": "批量移除标签",
+        "targetTags": "目标标签",
+        "note": "批量操作具有即时性，系统将在后台自动处理并更新统计数据。最近一次使用时间：{time}",
+        "confirmAction": "确认执行",
+        "finish": "完成批量标签"
+      },
+      "batchPush": {
+        "button": "批量推送",
+        "title": "批量推送设置",
+        "sendNow": "立即发送",
+        "scheduleSend": "定时发送",
+        "targetAudience": "目标人群：已选中的 {count} 位信众",
+        "crossPlatformSync": "跨平台同步发送",
+        "fields": {
+          "title": "推送标题",
+          "content": "推送内容",
+          "sendTime": "发送时间"
+        },
+        "placeholders": {
+          "content": "请输入推送消息内容..."
+        },
+        "defaultTitle": "批量关怀提醒",
+        "createTask": "创建推送任务",
+        "confirm": "确认批量推送"
+      },
+      "toasts": {
+        "synced": "全平台信众数据已同步",
+        "privateSent": "已向 {name} 发送私信",
+        "batchTagged": "已为 {count} 名信众更新标签",
+        "batchPushCreated": "批量推送任务已创建：{time}"
+      }
+    },
+    "tag": {
+      "autoTitle": "自动分类标签系统",
+      "configureRules": "配置规则",
+      "manualTitle": "手动标签管理",
+      "linkedCount": "关联 {count} 人",
+      "groups": { "activity": "活跃度标签", "interest": "兴趣标签", "identity": "身份标签" },
+      "rules": {
+        "activityTitle": "活跃度规则",
+        "interestTitle": "兴趣规则",
+        "identityTitle": "身份规则",
+        "activityDesc": "根据观看、评论、私信和法会参与频次自动分层。",
+        "interestDesc": "通过内容偏好和关键词行为识别信众兴趣方向。",
+        "identityDesc": "依据供奉、捐献、志愿报名和历史参与记录自动归类。"
+      },
+      "groupTags": {
+        "frequentCeremony": "法会常客",
+        "dailyCheckIn": "每日打卡",
+        "quietUser": "潜水用户",
+        "meditationInterest": "禅修爱好",
+        "scriptureStudy": "佛经研习",
+        "volunteerIntent": "义工意向",
+        "donor": "捐献者",
+        "seniorVolunteer": "资深志愿者",
+        "beginner": "初学者"
+      },
+      "defaultTags": { "tag1": "禅修爱好者", "tag2": "资深居士", "tag3": "义工群体", "tag4": "最近法会参与" },
+      "manualTags": {
+        "keyFocus": { "name": "重点关注用户" },
+        "eventPreRegister": { "name": "线下法会预报名" }
+      },
+      "ruleConfig": {
+        "title": "标签规则配置",
+        "subtitle": "配置自动分类的标签规则、扫描范围与判定条件",
+        "fields": {
+          "name": "标签规则名称",
+          "type": "规则类型",
+          "scan": "扫描范围",
+          "threshold": "触发阈值",
+          "condition": "判定条件"
+        },
+        "placeholders": {
+          "name": "例如：高意向法会报名",
+          "threshold": "例如：评论/私信 >= 5 次",
+          "condition": "输入关键词、行为频次、身份条件或 AI 语义规则..."
+        },
+        "typeOptions": {
+          "interest": "兴趣规则",
+          "identity": "身份规则",
+          "manualReview": "手动复核规则"
+        },
+        "scanOptions": {
+          "recent30": "近 30 天跨平台互动",
+          "recent90": "近 90 天法会与供奉记录",
+          "allHistory": "全部历史内容偏好"
+        },
+        "previewTitle": "标签规则配置预览",
+        "pendingThreshold": "待配置阈值",
+        "previewSummary": "当信众满足「{scan}」内的「{threshold}」条件时，系统将按「{type}」自动推荐或应用该标签，并进入人工复核队列。",
+        "saveButton": "保存标签规则配置"
+      },
+      "newTag": {
+        "button": "新增标签",
+        "title": "新增标签",
+        "subtitle": "创建并管理手动标签",
+        "fields": {
+          "name": "标签名称",
+          "type": "标签类型",
+          "scan": "标签扫描及其选项",
+          "color": "标签颜色",
+          "icon": "佛教图标",
+          "scenario": "使用场景与示例",
+          "description": "标签描述"
+        },
+        "placeholders": {
+          "name": "例如：五月法会意向",
+          "scenario": "例如：用于五月法会报名意向信众，后续推送共修提醒和报名链接...",
+          "description": "描述此标签的使用人群和目的..."
+        },
+        "types": { "manual": "手动标签", "auto": "自动标签", "activity": "活动标签", "identity": "身份标签", "interest": "兴趣标签" },
+        "colors": {
+          "red": "朱砂红",
+          "blue": "湖心蓝",
+          "green": "青竹绿",
+          "purple": "莲雾紫",
+          "amber": "香火金"
+        },
+        "scanOptions": {
+          "allAudience": "全部信众资料",
+          "recent30": "近 30 天互动记录",
+          "eventsAndOfferings": "法会报名与供奉记录",
+          "aiPreference": "AI 内容偏好识别"
+        },
+        "icons": { "lotus": "莲花", "prayer": "合十", "vow": "愿力", "bodhi": "菩提", "morning": "晨光" },
+        "smartRulesTitle": "智能规则配置",
+        "smartRuleCondition": "当满足：",
+        "estimatedCoverage": "预计覆盖：{count} 位信众",
+        "applySample": "点击自动填充",
+        "samples": {
+          "event": {
+            "title": "活动组织",
+            "content": "适用于活动报名、签到提醒和线下法会预热等场景，便于运营团队快速筛选高意向人群。"
+          },
+          "classification": {
+            "title": "用户分层",
+            "content": "适用于按兴趣、互动频次或供奉行为进行人群分层，后续可结合自动推送进行持续触达。"
+          }
+        },
+        "preview": {
+          "title": "预览将根据您选择的颜色和图标自动更新",
+          "effectTitle": "标签效果实时预览",
+          "effectHint": "预览将根据您选择的颜色和图标自动更新",
+          "namePreview": "标签名称预览",
+          "scenarioPreview": "使用场景与示例将在这里展示，便于确认标签在运营中的实际使用方式。",
+          "scanRange": "扫描范围：{scan}"
+        },
+        "createButton": "完成创建"
+      },
+      "toasts": { "ruleSaved": "标签规则已保存：{name}", "tagCreated": "标签已创建", "editingTag": "正在编辑标签：{name}", "tagDeleted": "标签已删除" }
+    },
+    "push": {
+      "title": "推送管理",
+      "newTask": "新建推送任务",
+      "subtabs": { "history": "任务记录", "config": "推送配置" },
+      "metrics": { "sentToday": "今日发送", "pendingTasks": "待发送任务", "avgClickRate": "平均点击率", "convertedSubscribers": "转化订阅数" },
+      "types": { "instant": "即时推送", "scheduled": "定时推送" },
+      "status": { "sentDone": "发送完毕", "pending": "待发送" },
+      "history": {
+        "title": "推送历史记录",
+        "fullLog": "查看完整日志",
+        "table": { "title": "推送标题", "type": "推送类型", "time": "推送时间", "people": "目标信众数", "interactions": "互动数据", "status": "状态" }
+      },
+      "config": {
+        "metrics": { "totalConfigs": "总配置数", "enabled": "启用中", "disabled": "已禁用", "lastRun": "最近运行", "estimatedAudience": "预计影响人数" },
+        "statusOptions": { "all": "所有状态", "enabled": "启用中", "disabled": "已禁用" },
+        "searchPlaceholder": "搜索配置名称、触发条件...",
+        "newAutomation": "新增自动化配置",
+        "selected": "已选择 {count} 项",
+        "batchEnable": "批量启用",
+        "batchDisable": "批量禁用",
+        "batchDelete": "批量删除",
+        "table": { "name": "配置名称", "trigger": "触发条件", "action": "执行动作", "status": "状态", "createdAt": "创建时间", "actions": "操作" },
+        "enabled": "已启用",
+        "disabled": "已禁用",
+        "enable": "启用",
+        "disable": "禁用",
+        "test": "运行测试",
+        "copy": "复制",
+        "copySuffix": "副本",
+        "toasts": { "batchEnabled": "已批量启用配置", "batchDisabled": "已批量禁用配置", "batchDeleted": "已批量删除配置", "testPassed": "{name} 测试运行通过", "copied": "配置已复制", "deleted": "配置已删除" }
+      },
+      "create": {
+        "title": "新建推送任务",
+        "subtitle": "创建个性化弘法讯息，精准触达每一位信众",
+        "editorTitle": "推送内容编辑",
+        "fields": { "title": "推送标题", "content": "推送正文", "link": "落地页链接 (可选)" },
+        "placeholders": { "title": "例如：浴佛节大法会通知", "content": "在此输入要发送的法讯或公告内容..." },
+        "contentCount": "已输入 {count} / {max} 字",
+        "aiTitle": "AI 智能推送优化",
+        "aiOptions": {
+          "item1": { "title": "AI内容个性化优化", "desc": "基于信众画像自动优化文案。" },
+          "item2": { "title": "AI推荐最佳推送时间", "desc": "自动分析转化率最高时刻。" },
+          "item3": { "title": "AI推荐最佳信众群体", "desc": "精准推荐匹配受众。" }
+        },
+        "sendSettings": {
+          "title": "发送设置",
+          "time": "发送时间",
+          "sendNow": "立即推送",
+          "scheduleSend": "定时推送",
+          "recurringSend": "周期性推送",
+          "estimatedAudience": "预计覆盖人数",
+          "estimatedAudienceValue": "2,480 人"
+        },
+        "preview": { "title": "推送预览", "now": "现在", "titlePlaceholder": "标题预览...", "contentPlaceholder": "正文内容预览将在这里显示..." },
+        "confirm": { "title": "确认发布", "button": "确认发布", "message": "即将向 {count} 名信众发布《{title}》，系统将按当前配置同步执行。" },
+        "cancel": "取消并返回",
+        "unnamedPush": "未命名推送",
+        "toasts": { "published": "推送任务已确认发布" }
+      },
+      "auto": {
+        "defaultConfigName": "新关注信众欢迎礼包",
+        "defaultConfigDesc": "自动化互动配置",
+        "toasts": { "saved": "自动化配置已保存", "enabled": "自动化配置已开启运行" },
+        "steps": { "step1": "基础信息", "step2": "触发条件", "step3": "执行动作", "step4": "高级配置" },
+        "basic": {
+          "priority": { "low": "低", "medium": "中", "high": "高" },
+          "templates": {
+            "welcome": { "title": "欢迎新用户", "desc": "信众首次关注或加入后自动发送欢迎及入门引导。" },
+            "reminder": { "title": "活动提醒", "desc": "在法会、讲经等活动开始前自动提醒已报名的信众。" }
+          }
+        },
+        "trigger": {
+          "time": { "title": "时间触发", "desc": "支持定时、特定日期或周期触发。" },
+          "event": { "title": "事件触发", "desc": "基于新关注、首供奉、报名等节点。" },
+          "behavior": { "title": "行为触发", "desc": "针对完播、签到、评论等行为触发。" },
+          "content": { "title": "内容触发", "desc": "利用 AI 识别关键词和情感极性。" },
+          "timeOptions": {
+            "scheduled": { "title": "定时触发", "desc": "在指定的具体日期和时间点触发" },
+            "recurring": { "title": "周期性触发", "desc": "每日、每周或每月固定时间触发" }
+          },
+          "events": { "follow": "新信众关注", "donation": "首次在线供奉", "offlineSignup": "线下活动报名" },
+          "behaviors": {
+            "item1": { "name": "观看完成度达到 100%", "source": "观看短视频" },
+            "item2": { "name": "累计签到次数满 7 次", "source": "打卡签到" }
+          }
+        },
+        "actions": { "modes": { "template": "使用模板", "custom": "自定义内容", "ai": "AI 自动生成" } }
+      },
+      "bot": {
+        "title": "AI 小助手",
+        "status": { "running": "运行中", "paused": "已暂停" },
+        "metrics": { "responsesToday": "今日响应次数", "avgResponseTime": "平均响应时间", "resolutionRate": "解决问题率" },
+        "actions": {
+          "stop": "紧急停止机器人",
+          "restart": "重新启动机器人",
+          "saveConfig": "保存 AI 小助手配置"
+        },
+        "autoReply": {
+          "title": "关键词自动回复设置及其规则示例",
+          "addRule": "+ 添加新的回复规则",
+          "keywordPrefix": "关键词：",
+          "replyPrefix": "回复：",
+          "samples": {
+            "greeting": {
+              "keywords": "阿弥陀佛, 你好, 早上好",
+              "reply": "阿弥陀佛，同修，愿你今日法喜充满。"
+            },
+            "location": {
+              "keywords": "地址, 法会, 怎么去",
+              "reply": "本寺院地址位于... 您可以乘坐... [发送地址位置卡片]"
+            }
+          }
+        },
+        "autoLike": {
+          "title": "自动点赞设置",
+          "toggle": "开启自动点赞",
+          "interval": "点赞间隔时间",
+          "to": "至",
+          "seconds": "秒",
+          "scope": "作用范围：信众发布的相关动态、评论"
+        },
+        "autoFollow": {
+          "title": "自动关注设置",
+          "toggle": "开启自动关注",
+          "condition": "关注触发条件",
+          "target": "目标：建立高粘性核心信众群体",
+          "conditions": {
+            "interactionFrequency": "互动频率 > 5 次/周",
+            "firstDonation": "完成首次捐献后",
+            "registeredOverYear": "注册时间超过 1 年"
+          }
+        },
+        "toasts": { "saved": "AI 小助手配置已保存", "replyRuleAdded": "已添加新的回复规则" },
+        "replyRule": {
+          "title": "新增关键词自动回复",
+          "subtitle": "配置命中关键词、匹配方式与自动回复内容",
+          "fields": {
+            "keywords": "关键词及其示例",
+            "match": "匹配方式及其选项",
+            "reply": "自动回复内容及其说明"
+          },
+          "placeholders": {
+            "keywords": "例如：报名, 共修, 活动",
+            "reply": "输入命中关键词后的自动回复内容"
+          },
+          "saveImmediately": "保存后立即启用",
+          "saveButton": "保存回复规则",
+          "match": { "fuzzy": "模糊匹配", "exact": "精确匹配", "semantic": "语义匹配" }
+        }
+      }
+    },
+    "bot": {
+      "title": "AI 小助手",
+      "status": { "running": "运行中", "paused": "已暂停" },
+      "metrics": { "responsesToday": "今日响应次数", "avgResponseTime": "平均响应时间", "resolutionRate": "解决问题率" },
+      "actions": {
+        "stop": "紧急停止机器人",
+        "restart": "重新启动机器人",
+        "saveConfig": "保存 AI 小助手配置"
+      },
+      "autoReply": {
+        "title": "关键词自动回复设置及其规则示例",
+        "addRule": "+ 添加新的回复规则",
+        "keywordPrefix": "关键词：",
+        "replyPrefix": "回复：",
+        "samples": {
+          "greeting": {
+            "keywords": "阿弥陀佛, 你好, 早上好",
+            "reply": "阿弥陀佛，同修，愿你今日法喜充满。"
+          },
+          "location": {
+            "keywords": "地址, 法会, 怎么去",
+            "reply": "本寺院地址位于... 您可以乘坐... [发送地址位置卡片]"
+          }
+        }
+      },
+      "autoLike": {
+        "title": "自动点赞设置",
+        "toggle": "开启自动点赞",
+        "interval": "点赞间隔时间",
+        "to": "至",
+        "seconds": "秒",
+        "scope": "作用范围：信众发布的相关动态、评论"
+      },
+      "autoFollow": {
+        "title": "自动关注设置",
+        "toggle": "开启自动关注",
+        "condition": "关注触发条件",
+        "target": "目标：建立高粘性核心信众群体",
+        "conditions": {
+          "interactionFrequency": "互动频率 > 5 次/周",
+          "firstDonation": "完成首次捐献后",
+          "registeredOverYear": "注册时间超过 1 年"
+        }
+      },
+      "toasts": { "saved": "AI 小助手配置已保存", "replyRuleAdded": "已添加新的回复规则" },
+      "replyRule": {
+        "title": "新增关键词自动回复",
+        "subtitle": "配置命中关键词、匹配方式与自动回复内容",
+        "fields": {
+          "keywords": "关键词及其示例",
+          "match": "匹配方式及其选项",
+          "reply": "自动回复内容及其说明"
+        },
+        "placeholders": {
+          "keywords": "例如：报名, 共修, 活动",
+          "reply": "输入命中关键词后的自动回复内容"
+        },
+        "saveImmediately": "保存后立即启用",
+        "saveButton": "保存回复规则",
+        "match": { "fuzzy": "模糊匹配", "exact": "精确匹配", "semantic": "语义匹配" }
+      }
+    },
+    "automation": {
+      "pageTitle": "新增自动化配置",
+      "easyMode": "简易模式",
+      "proMode": "专业模式",
+      "saveDraft": "保存草稿",
+      "saveAndEnable": "保存并启用",
+      "header": {
+        "newTitle": "新增自动化配置",
+        "editTitle": "编辑自动化配置"
+      },
+      "steps": { "step1": "基础信息", "step2": "触发条件", "step3": "执行动作", "step4": "高级配置" },
+      "templates": {
+        "welcome": { "title": "欢迎新用户", "desc": "信众首次关注或加入后自动发送欢迎及入门引导。" },
+        "reminder": { "title": "活动提醒", "desc": "在法会、讲经等活动开始前自动提醒已报名的信众。" }
+      },
+      "templateSelector": {
+        "title": "选择配置模板",
+        "more": "更多模板..."
+      },
+      "fields": {
+        "name": "配置名称及其示例",
+        "desc": "配置描述及其示例",
+        "priority": "优先级",
+        "initialStatus": "初始状态",
+        "enableImmediately": "创建后立即启用"
+      },
+      "placeholders": { "name": "例如：清晨坐禅引导", "desc": "简要说明此自动化的用途和预期效果..." },
+      "trigger": {
+        "addBehaviorCondition": "+ 添加行为条件",
+        "contentTitle": "内容触发（AI 智能识别）",
+        "keywordLabel": "识别关键词及其介绍",
+        "keywordPlaceholder": "多关键词用逗号分隔",
+        "sentimentLabel": "情感倾向识别及其选项",
+        "sentimentOptions": {
+          "all": "不限",
+          "positive": "积极/法喜",
+          "negative": "消极/寻求帮助",
+          "neutral": "中性"
+        }
+      },
+      "actions": {
+        "contentConfig": "推送内容配置",
+        "templateDescription": "南无阿弥陀佛，自动渲染信众昵称、来源平台和最近互动主题。",
+        "previewFullContent": "预览完整内容",
+        "channel": "推送渠道",
+        "executionTiming": "执行时间策略及其选项",
+        "executionTimingHint": "根据信众过去 30 天的互动行为，AI 将在其最可能点击的时段进行发送。",
+        "executionOptions": {
+          "sendNow": "立即推送",
+          "delayFiveMinutes": "延迟 5 分钟推送",
+          "aiOptimized": "智能择时（AI 预测信众活跃点）"
+        },
+        "audienceFilter": "目标受众过滤",
+        "dynamicFilter": "动态筛选条件",
+        "configureFilter": "配置筛选",
+        "tagFilter": "标签：初学者",
+        "regionFilter": "所在地区：东亚",
+        "estimatedCoverage": "预估覆盖：",
+        "peopleUnit": "人",
+        "simulateCoverage": "模拟覆盖人群"
+      },
+      "advanced": {
+        "frequencyTitle": "频率限制与冷却",
+        "triggerLimit": "触发次数上线",
+        "triggerLimitUnit": "次",
+        "cooldown": "触发冷却时间",
+        "cooldownUnit": "小时",
+        "activeWindow": "生效时间段",
+        "startDate": "开始日期",
+        "endDate": "结束日期",
+        "quietHours": "不发送时间段（静音期）",
+        "testingTitle": "测试与预测",
+        "simulateTest": "模拟触发测试",
+        "predictedConversion": "预测转化率",
+        "predictedComplaint": "预测投诉率",
+        "aiRecommendation": "AI 预测该配置在当前设定下对信众干扰极低，推荐部署。"
+      },
+      "common": {
+        "previous": "上一步",
+        "next": "下一步",
+        "completeHint": "请填写完整后再继续",
+        "completePreview": "完成预览"
+      }
+    }
+  },
+  "analytics": {
+    "routeTitle": "数据统计",
+    "pageTitle": "数据统计",
+    "pageSubtitle": "洞察全网传播回向，感知众生法喜盈满",
+    "exportReport": "导出统计报表",
+    "itemUnit": "份",
+    "rangeTo": "至",
+    "currentPeriod": "当前统计周期：",
+    "aiTitle": "AI智能运营建议",
+    "refreshSuggestion": "刷新建议",
+    "refreshing": "刷新中",
+    "currentPerformance": "当前表现分析",
+    "aiSuggestion": "AI优化建议",
+    "expectedLift": "预期提升",
+    "summaryTitle": "全渠道汇总表现",
+    "publishSectionTitle": "发布作品构成与趋势",
+    "compositionRatio": "构成比例",
+    "publishTrend": "发布趋势",
+    "totalPublished": "总发布量",
+    "workTypeBreakdown": "作品类型细分",
+    "loading": "加载中...",
+    "noData": "暂无数据",
+    "regionDistribution": "受众地区分布",
+    "fansGrowthTrend": "粉丝增长趋势",
+    "newFollowers": "新增关注",
+    "netGrowth": "净增长",
+    "active24Hours": "24小时活跃度",
+    "currentSelectedHour": "当前选中：{hour}，",
+    "bestPublishWindow": "建议在 {hour} 前后发布。",
+    "topWorksTitle": "表现最突出的作品",
+    "viewAllCreations": "查看全部创作",
+    "publishedAtShort": "发布于",
+    "publishNote": "本月长视频产出增加 15%，带动全渠道播放量增长 22%。",
+    "detail": "详情",
+    "detailPublishedAt": "发布时间:",
+    "adoptedSuggestion": "已采纳发布建议",
+    "channelInteractionTrend": "各渠道互动趋势 (7天)",
+    "channelTrafficShare": "渠道流量份额对比",
+    "footer": "数字弘法 · 数据智慧",
+    "chartSeries": {
+      "publishComposition": "发布构成",
+      "publishCount": "发布量",
+      "audienceRegion": "受众地区",
+      "activity": "活跃度",
+      "trafficShare": "渠道流量份额"
+    },
+    "suggestions": {
+      "bestPublishTime": {
+        "title": "最佳发布时间",
+        "analysis": "20:00 - 21:30 为流量巅峰",
+        "suggestion": "建议在该时段发布长视频作品",
+        "expectation": "互动率提升 32%"
+      },
+      "contentTypeRecommendation": {
+        "title": "内容类型推荐",
+        "analysis": "短视频完播率达 68%",
+        "suggestion": "增加“禅茶一味”系列产出",
+        "expectation": "粉丝转化提升 2.5倍"
+      },
+      "engagementConversionStrategy": {
+        "title": "互动转化策略",
+        "analysis": "评论区高频疑问增加",
+        "suggestion": "针对日常修行题材开启直播",
+        "expectation": "核心信众留存提升 15%"
+      },
+      "longVideoOptimization": {
+        "title": "长视频优化",
+        "analysis": "4K 画质视频完播率更高",
+        "suggestion": "提升后期剪辑质量，加入中英双语字幕",
+        "expectation": "全球点击率提升 20%"
+      },
+      "seoKeywords": {
+        "title": "SEO 关键词",
+        "analysis": "Mindfulness 搜索量上升",
+        "suggestion": "标题和描述中增加英文禅修关键词",
+        "expectation": "搜索推荐位占比提升 15%"
+      },
+      "communityInteraction": {
+        "title": "社区互动",
+        "analysis": "投票帖参与度极高",
+        "suggestion": "每周发布 2 次社区投票",
+        "expectation": "频道活跃度提升 10%"
+      },
+      "trendingAudio": {
+        "title": "热门音频",
+        "analysis": "空灵系音乐近期流行",
+        "suggestion": "使用热门禅意音频作为背景乐",
+        "expectation": "推荐流曝光量提升 45%"
+      },
+      "fastPacedEditing": {
+        "title": "快节奏剪辑",
+        "analysis": "前 3 秒跳出率较高",
+        "suggestion": "将视觉冲击力强的佛像画面放在开头",
+        "expectation": "完播率提升 18%"
+      },
+      "duetChallenge": {
+        "title": "合拍挑战",
+        "analysis": "粉丝喜欢参与互动",
+        "suggestion": "发起 #一分钟禅定 挑战赛",
+        "expectation": "裂变增长率提升 30%"
+      },
+      "communityOps": {
+        "title": "社群运营",
+        "analysis": "小组内分享转化率最高",
+        "suggestion": "将作品转发至相关小组",
+        "expectation": "主页访问量提升 25%"
+      },
+      "writtenImpact": {
+        "title": "文字力量",
+        "analysis": "深读类文字长帖受众稳定",
+        "suggestion": "视频配合 300 字以上感悟文字发布",
+        "expectation": "分享次数提升 12%"
+      },
+      "eventBooking": {
+        "title": "活动预约",
+        "analysis": "Events 功能使用率低",
+        "suggestion": "利用 Event 预告线上共修活动",
+        "expectation": "活动参与人数提升 40%"
+      },
+      "visualAesthetics": {
+        "title": "视觉美学",
+        "analysis": "九宫格布局影响关注率",
+        "suggestion": "保持色调一致，采用极简主义排版",
+        "expectation": "主页关注转化提升 15%"
+      },
+      "reelsBoost": {
+        "title": "Reels 爆发",
+        "analysis": "Reels 权重目前处于高位",
+        "suggestion": "将 15s 以内精选片段发布至 Reels",
+        "expectation": "触达量增长 50%"
+      },
+      "storyInteraction": {
+        "title": "快拍互动",
+        "analysis": "Stories 贴纸点击率高",
+        "suggestion": "使用提问贴纸收集信众困惑",
+        "expectation": "私域流量导向提升 20%"
+      },
+      "precisionPush": {
+        "title": "精准推送",
+        "analysis": "一对一回复最能建立信任",
+        "suggestion": "利用官方号群发功能推送每日法语",
+        "expectation": "用户黏性提升 35%"
+      },
+      "imageTextCards": {
+        "title": "图文卡片",
+        "analysis": "Rich Message 点击率优于纯文本",
+        "suggestion": "定制专属禅意图文消息按钮",
+        "expectation": "官网导流提升 25%"
+      },
+      "checkInCampaign": {
+        "title": "签到活动",
+        "analysis": "粉丝喜欢福利反馈",
+        "suggestion": "设置每日签到领取禅意壁纸活动",
+        "expectation": "每日开启率提升 18%"
+      }
+    },
+    "aria": {
+      "publishCompositionChart": "发布作品构成饼图",
+      "publishTrendChart": "发布趋势折线图",
+      "regionDistributionChart": "受众地区分布饼图",
+      "growthTrendChart": "粉丝增长趋势折线图",
+      "activeHourChart": "24小时活跃度柱状图",
+      "channelInteractionTrendChart": "各渠道互动趋势折线图",
+      "channelTrafficShareChart": "渠道流量份额饼图"
+    },
+    "ranges": {
+      "7d": "过去7天",
+      "28d": "过去28天",
+      "60d": "过去60天",
+      "custom": "自定义时间"
+    },
+    "channels": {
+      "all": "全渠道",
+      "youtube": "YouTube",
+      "tiktok": "TikTok",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "line": "Line"
+    },
+    "metrics": {
+      "totalFollowers": "总粉丝数",
+      "youtubeViews": "YouTube 浏览量",
+      "tiktokViews": "TikTok 浏览量",
+      "facebookViews": "Facebook 浏览量",
+      "instagramViews": "Instagram 浏览量",
+      "lineClicks": "Line 点击量",
+      "newFollowersMetric": "新增粉",
+      "activeRate": "活跃率",
+      "likes": "点赞",
+      "comments": "评论",
+      "shares": "分享",
+      "interactions": "互动",
+      "favorites": "收藏",
+      "forwards": "转发",
+      "groupForwards": "群聊转发",
+      "communities": "社群数",
+      "flat": "持平"
+    },
+    "table": {
+      "workInfo": "作品信息",
+      "type": "类型",
+      "traffic": "全网流量",
+      "interaction": "互动表现",
+      "primaryChannel": "主攻渠道",
+      "actions": "操作"
+    },
+    "workTypes": {
+      "zenVideo": "禅意视频",
+      "poster": "佛系海报",
+      "dharmaCard": "法句卡片",
+      "other": "其它"
+    },
+    "regions": {
+      "china": "中国",
+      "malaysia": "马来西亚",
+      "singapore": "新加坡",
+      "unitedStates": "美国",
+      "taiwan": "台湾"
+    },
+    "modalMetrics": {
+      "views": "浏览",
+      "likes": "点赞",
+      "newFollowers": "新增粉",
+      "plays": "播放",
+      "clicks": "点击",
+      "forwards": "转发"
+    },
+    "weekdays": {
+      "mon": "周一",
+      "tue": "周二",
+      "wed": "周三",
+      "thu": "周四",
+      "fri": "周五",
+      "sat": "周六",
+      "sun": "周日"
+    },
+    "toasts": {
+      "selectCustomRange": "请选择自定义统计时间",
+      "switchedRange": "已切换为{range}",
+      "refreshedSuggestions": "AI建议已根据最新数据完成刷新",
+      "reportExported": "统计报表已生成：{fileName}",
+      "reportExportFailed": "统计报表导出失败，请稍后重试"
+    }
+  },
+  "templeActivities": {
+    "routeTitle": "寺庙应用",
+    "detailRouteTitle": "应用详情",
+    "pageEyebrow": "数字弘法服务与法缘连接",
+    "pageTitle": "寺庙应用",
+    "pageSubtitle": "参考原型重组线上导览、供养、法会与日常修持入口，并把线下活动、法务日历与功德记录集中到同一页。",
+    "backToList": "返回应用列表",
+    "loading": "应用内容加载中...",
+    "notFound": "未找到对应的应用详情。",
+    "empty": "当前分类下暂无应用。",
+    "todayCard": {
+      "label": "当前日期",
+      "value": "2026年5月5日"
+    },
+    "sections": {
+      "digitalServices": "数字佛事应用",
+      "digitalServicesHint": "统一呈现寺庙导航、云供养、法会直播与修持工具。",
+      "upcomingEvents": "近期线下活动",
+      "upcomingEventsHint": "同步展示已报名活动与当前开放席位。"
+    },
+    "actions": {
+      "viewSchedule": "查看日程",
+      "enterHall": "进入共修殿",
+      "viewCertificate": "查看功德证书"
+    },
+    "filters": {
+      "all": "全部",
+      "navigation": "导览",
+      "donation": "祈福供养",
+      "puja": "法会报名",
+      "festival": "佛教节庆",
+      "dailyPractice": "日常修持"
+    },
+    "categories": {
+      "navigation": "导航",
+      "donation": "供养",
+      "puja": "法会与仪轨",
+      "festival": "节庆",
+      "dailyPractice": "日常修持"
+    },
+    "labels": {
+      "source": "来源：",
+      "publishTime": "发布时间：",
+      "location": "活动地点",
+      "schedule": "活动时间",
+      "contact": "咨询方式",
+      "notices": "参与须知"
+    },
+    "calendar": {
+      "title": "法务日历",
+      "monthLabel": "2026年5月",
+      "weekDays": ["日", "一", "二", "三", "四", "五", "六"],
+      "days": [
+        { "label": "26", "muted": true },
+        { "label": "27", "muted": true },
+        { "label": "28", "muted": true },
+        { "label": "29", "muted": true },
+        { "label": "30", "muted": true },
+        { "label": "1" },
+        { "label": "2" },
+        { "label": "3", "dot": "accent" },
+        { "label": "4" },
+        { "label": "5", "active": true },
+        { "label": "6" },
+        { "label": "7" },
+        { "label": "8", "dot": "primary" },
+        { "label": "9" },
+        { "label": "10" },
+        { "label": "11" },
+        { "label": "12", "dot": "primary" },
+        { "label": "13" },
+        { "label": "14" },
+        { "label": "15", "dot": "primary" },
+        { "label": "16" }
+      ],
+      "moonPhase": "月相：盈凸月"
+    },
+    "coPractice": {
+      "title": "线上共修",
+      "subtitle": "加入正在进行的共修房间，与法友同步修持。",
+      "actionText": "进入共修殿",
+      "rooms": [
+        {
+          "status": "正在进行",
+          "title": "安般念共修",
+          "meta": "456 人参与 · 已开始 20 分钟",
+          "live": true
+        },
+        {
+          "status": "即将开始",
+          "title": "慈心经诵读",
+          "meta": "45 分钟后开始 · 128 人等待"
+        }
+      ]
+    },
+    "meritPanel": {
+      "title": "功德记录",
+      "totalLabel": "累计功德",
+      "totalValue": "12,850",
+      "progress": "65%",
+      "nextLevel": "下一等级：虔信优婆塞",
+      "actionText": "查看功德证书",
+      "records": [
+        {
+          "title": "随喜供养",
+          "date": "2026年5月5日",
+          "value": "+500",
+          "icon": "ph:bowl-food",
+          "tone": "orange"
+        },
+        {
+          "title": "线上共修",
+          "date": "2026年5月4日",
+          "value": "+200",
+          "icon": "ph:leaf",
+          "tone": "blue"
+        },
+        {
+          "title": "供灯回向",
+          "date": "2026年5月2日",
+          "value": "+108",
+          "icon": "ph:lamp",
+          "tone": "gold"
+        }
+      ]
+    },
+    "upcomingEvents": [
+      {
+        "day": "12",
+        "month": "5月",
+        "title": "暮间禅修静坐",
+        "venue": "主禅堂",
+        "time": "18:00 - 20:30",
+        "statusLabel": "状态",
+        "statusText": "已报名",
+        "kind": "registered"
+      },
+      {
+        "day": "15",
+        "month": "5月",
+        "title": "般若共学会",
+        "venue": "法堂书院",
+        "time": "14:00 - 16:00",
+        "statusLabel": "余位",
+        "statusText": "12 席",
+        "kind": "open",
+        "actionText": "报名参加"
+      }
+    ],
+    "items": {
+      "digital-watprayoon": {
+        "title": "数字帕荣寺",
+        "eyebrow": "沉浸式导览",
+        "posterTitle": "数字帕荣寺",
+        "subtitle": "以沉浸式动线浏览寺院空间、建筑故事与参访说明。",
+        "meta": "2.4k 活跃参与",
+        "cta": "进入帕荣寺",
+        "summary": "通过一张总览地图串联大殿、禅堂、经藏阁与游客服务点，适合线上导览与线下到访前预习。",
+        "source": "寺院数智服务中心",
+        "publishTime": "2026-05-05 09:00",
+        "location": "线上导览中心",
+        "schedule": "全天开放",
+        "contact": "导览服务台 / 线上客服",
+        "paragraphs": [
+          "数字寺院模块以参访路径为核心，整合殿堂介绍、礼佛须知与重点路线推荐，让初次到访者先在手机端完成认路。",
+          "页面中的热点节点会同步显示开放时段、讲解语音和礼仪提示，方便志工在节庆高峰期引导访客分流。"
+        ],
+        "notices": [
+          "馆舍开放状态会依据寺务安排实时更新。",
+          "如需预约团体导览，请提前一日联系服务台。"
+        ]
+      },
+      "rejoice-in-merit": {
+        "title": "随喜功德（Rejoice in Merit）",
+        "eyebrow": "随喜供灯",
+        "posterTitle": "随喜功德",
+        "subtitle": "在线完成供灯与回向登记，让每一份善念都能及时送达。",
+        "meta": "可随时回向",
+        "cta": "前往随喜",
+        "summary": "将随喜供灯、祈愿填写与功德留存整合到同一页面，适合日常祈福与节庆共修时快速参与。",
+        "source": "线上功德堂",
+        "publishTime": "2026-05-06 08:30",
+        "location": "随喜供灯中心",
+        "schedule": "全天开放",
+        "contact": "功德堂线上客服",
+        "paragraphs": [
+          "随喜功德页面把供灯、心愿与回向对象整合为简单流程，减少重复填写，让发心者能更专注于当下善念。",
+          "提交后会同步生成功德记录，方便后续查看供养内容与回向历史，也便于寺院统一进行法务处理。"
+        ],
+        "notices": [
+          "提交后可在个人记录中查看本次随喜内容。",
+          "节庆期间访问量较高时，系统可能会稍有延迟。"
+        ]
+      },
+      "digital-temple": {
+        "title": "数字寺庙（Digital Temple）",
+        "eyebrow": "寺务总览",
+        "posterTitle": "数字寺庙",
+        "subtitle": "汇集寺院空间、服务入口与线上参访说明，一站进入完整的数字寺庙场景。",
+        "meta": "多端可访问",
+        "cta": "进入寺庙",
+        "summary": "将寺庙导览、场景介绍与常用服务整合为统一入口，适合初次访问者快速理解整体应用结构。",
+        "source": "数字寺务平台",
+        "publishTime": "2026-05-06 09:10",
+        "location": "数字寺庙平台",
+        "schedule": "全天开放",
+        "contact": "平台在线客服",
+        "paragraphs": [
+          "数字寺庙卡片对应的是完整平台入口，适合从总览角度浏览寺院数字化服务，而不是只停留在单一功能页面。",
+          "用户可由此继续进入导览、供养、活动与纪念等不同板块，形成更清晰的一站式访问路径。"
+        ],
+        "notices": [
+          "部分功能可能会依访问设备显示不同交互布局。",
+          "若页面首次加载较慢，可刷新后重新进入。"
+        ]
+      },
+      "online-puja": {
+        "title": "线上点灯",
+        "eyebrow": "实时仪轨",
+        "posterTitle": "线上点灯",
+        "subtitle": "同步早晚课、诵经与祝祷流程，支持线上回向登记。",
+        "meta": "直播中 · 可提交回向",
+        "cta": "开始点灯",
+        "summary": "把法会直播、回向名单与法务公告集中到同一页，方便无法到场的信众同步参与。",
+        "source": "法务组",
+        "publishTime": "2026-05-05 06:20",
+        "location": "大雄宝殿直播位",
+        "schedule": "早课 06:30 / 晚课 19:00",
+        "contact": "法务组直播席位",
+        "paragraphs": [
+          "法会直播页支持实时观看、切换仪轨说明与提交回向信息，适合作为寺院日常线上法务的统一入口。",
+          "直播结束后会自动沉淀为回放内容，并保留法会简介、供花说明与下次直播提醒。"
+        ],
+        "notices": [
+          "提交回向名单后，系统会在下一场法会前完成整理。",
+          "直播过程中若网络中断，可刷新页面继续观看。"
+        ]
+      },
+      "cloud-worship": {
+        "title": "云端浴佛",
+        "eyebrow": "供花供灯",
+        "posterTitle": "云端浴佛",
+        "subtitle": "在线供花、供灯、上香与回向，把供养流程做得清晰可追踪。",
+        "meta": "功德 +50",
+        "cta": "开始浴佛",
+        "summary": "提供标准化供养清单、回向对象填写和功德记录，让线上供养流程既庄重又易于理解。",
+        "source": "客堂与功德处",
+        "publishTime": "2026-05-04 11:30",
+        "location": "线上功德堂",
+        "schedule": "全天开放，节庆高峰延时服务",
+        "contact": "功德处值班微信",
+        "paragraphs": [
+          "云端供养模块把供花、供灯、随喜与专项功德牌位整理为统一入口，并在提交后自动写入个人功德记录。",
+          "寺院后台可查看供养高峰、回向主题与节庆需求，为现场法务与物资准备提供依据。"
+        ],
+        "notices": [
+          "线上供养完成后，可在个人中心查看电子回执。",
+          "专项功德项目的进度说明会在月度公示中更新。"
+        ]
+      },
+      "mindfulness-companion": {
+        "title": "日行一善",
+        "eyebrow": "日课管理",
+        "posterTitle": "日行一善",
+        "subtitle": "记录静坐、听经、抄经与日记，把修持节奏沉淀成个人路径。",
+        "meta": "已连续 15 天",
+        "cta": "立即供养",
+        "summary": "把每日功课、提醒、音频与日记整合到一个练习面板，帮助用户稳定建立修持节律。",
+        "source": "寺院修学支持组",
+        "publishTime": "2026-05-03 08:15",
+        "location": "个人修持空间",
+        "schedule": "可自定义晨修与晚修提醒",
+        "contact": "线上修学助教",
+        "paragraphs": [
+          "修持伴行以“开始更容易，坚持更自然”为目标，将静坐计时、法音播放与修持日志放进统一界面。",
+          "页面会根据连续打卡、最近参与法会与个人偏好，推荐更合适的练习内容和共修时段。"
+        ],
+        "notices": [
+          "修持数据默认仅个人可见，可自行选择是否分享至共修圈。",
+          "连续打卡奖励会在每日 23:59 后统一结算。"
+        ]
+      },
+      "sacred-festivals": {
+        "title": "祈福供养",
+        "eyebrow": "全年节庆",
+        "posterTitle": "祈福供养",
+        "subtitle": "整理浴佛节、卫塞节与寺院专场活动，方便快速查看时间与参与方式。",
+        "meta": "下一场：卫塞节",
+        "cta": "立即祈福",
+        "summary": "以月历和专题卡片形式汇总全年节庆重点，让节庆宣传、预约与志工协作有统一入口。",
+        "source": "寺院新媒体中心",
+        "publishTime": "2026-05-02 16:40",
+        "location": "节庆专题页",
+        "schedule": "随法讯发布时间更新",
+        "contact": "节庆协调组",
+        "paragraphs": [
+          "节庆法讯页会统一展示活动时间、空间安排、报名方式与传播海报，减少信众在多个群组间反复查找。",
+          "对寺院内部而言，这也是发布彩排通知、志工轮值与节庆物资说明的同一协作面板。"
+        ],
+        "notices": [
+          "大型节庆可能需要提前预约入场，请留意法讯说明。",
+          "志工排班与交通提醒会在活动前三天补充更新。"
+        ]
+      },
+      "dharma-support-fund": {
+        "title": "禅修",
+        "eyebrow": "公益护持",
+        "posterTitle": "禅修",
+        "subtitle": "面向修缮、教育与社区关怀的专项基金入口，展示项目说明与进度。",
+        "meta": "已完成安全认证",
+        "cta": "进入禅修",
+        "summary": "把弘法、修缮与慈善专项做成清晰的项目列表，便于长期护持与阶段性公示。",
+        "source": "公益事务处",
+        "publishTime": "2026-05-01 10:10",
+        "location": "线上护持中心",
+        "schedule": "按项目周期持续开放",
+        "contact": "公益事务处专线 021-5688-1088",
+        "paragraphs": [
+          "护持基金页按照项目类型拆分为寺院修缮、僧众教育与社区关怀三条主线，并同步展示募资进度与阶段性成果。",
+          "每个项目都保留执行说明、票据公示与里程碑回顾，让长期护持者能够清楚了解资金去向。"
+        ],
+        "notices": [
+          "专项项目的执行简报会按月更新。",
+          "如需开具捐赠凭证，请在提交后补充完整个人信息。"
+        ]
+      },
+      "online-memorial-shrine": {
+        "title": "线上纪念堂",
+        "eyebrow": "追思祭拜",
+        "posterTitle": "线上纪念堂",
+        "subtitle": "在线完成牌位追思、供花祭拜与纪念祈愿。",
+        "meta": "全天开放",
+        "cta": "前往祭拜",
+        "summary": "为远程追思、线上供花与祈愿祭拜提供统一入口，方便随时表达缅怀与祝祷。",
+        "source": "线上纪念服务中心",
+        "publishTime": "2026-05-06 10:00",
+        "location": "线上纪念堂",
+        "schedule": "全天开放",
+        "contact": "纪念堂线上客服",
+        "paragraphs": [
+          "线上纪念堂支持远程祭拜、敬献鲜花与祈愿留言，让无法到场的家属也能完成庄重纪念。",
+          "页面同时保留牌位说明、祭拜流程和节日提醒，方便用户在合适时间进行追思。"
+        ],
+        "notices": [
+          "提交纪念信息后，可在个人记录中查看。",
+          "节日期间祭拜人数较多，建议错峰访问。"
+        ]
+      }
+    }
+  },
+  "studioDharmaCard": {
+    "routeTitle": "佛语金句卡片",
+    "pageTitle": "法语卡片生成",
+    "contentLabel": "内容与素材",
+    "inputPlaceholder": "输入佛经语句、修持心得...",
+    "inputHint": "建议：短句效果更佳",
+    "uploadedHint": "背景参考图已上传",
+    "uploadHint": "点击或拖拽上传背景参考图",
+    "styleLabel": "卡片风格",
+    "aspectRatioLabel": "画面比例",
+    "generate": "智慧生成",
+    "regenerate": "重新生成",
+    "historyTitle": "历史记录",
+    "emptyHistory": "暂无生成记录",
+    "generating": "正在感悟法意...",
+    "previewHint": "点击“智慧生成”预览效果",
+    "previewSignature": "悟",
+    "previewSeal": "印",
+    "publishAction": "一键发布",
+    "justGenerated": "刚刚生成",
+    "justPublished": "刚刚发布",
+    "publishedHistoryTitle": "已发布 · 佛语金句卡片",
+    "styles": {
+      "han": "汉传禅意",
+      "nan": "南传清修",
+      "zang": "藏传秘境",
+      "other": "其他幻境"
+    },
+    "defaults": {
+      "cardTitle": "心生万象",
+      "cardDescription": "愿以清净心，照见自在境。",
+      "emptyDescriptionLine1": "不取于相，如如不动。",
+      "emptyDescriptionLine2": "凡所有相，皆是虚妄。"
+    },
+    "review": {
+      "title": "AI内容合规审核",
+      "checking": "AI正在深度审核内容合规性",
+      "checkingOpinion": "正在对视觉元素、文案意境及佛教价值观符合度进行多维分析...",
+      "passedWithFeedback": "审核通过+审核意见",
+      "failedWithFeedback": "审核未通过+审核意见",
+      "passed": "审核通过",
+      "failed": "审核未通过",
+      "passedSubtitle": "内容符合佛教价值观及平台发布规范",
+      "failedSubtitle": "发现潜在风险或不符合禅意风格",
+      "feedbackLabel": "审核意见",
+      "timeLabel": "审核时间",
+      "idLabel": "ID",
+      "regenerateContent": "重新生成内容",
+      "continuePublish": "继续发布",
+      "apiSuccess": "审核接口响应成功：内容适合公开发布。",
+      "apiFailure": "审核接口响应失败：请重新生成或调整内容。",
+      "passedDetails": {
+        "detail1": "宗教表达语义温和，无极端或误导性描述。",
+        "detail2": "图片素材未命中版权与敏感画面风险。",
+        "detail3": "平台敏感词与社区规范检查通过。"
+      },
+      "failedDetails": {
+        "detail1": "检测到部分表述可能被理解为绝对化功德承诺。",
+        "detail2": "建议重新生成内容，弱化营销化语气并保留修行启发。",
+        "detail3": "当前内容暂不进入一键发布流程。"
+      }
+    },
+    "publish": {
+      "title": "一键发布",
+      "channelLabel": "选择发布渠道（多选）",
+      "syncLabel": "同步发布到选中的所有平台",
+      "aiTitleLabel": "AI推荐标题",
+      "refreshBatch": "换一批",
+      "customTitle": "自定义标题",
+      "customTitlePlaceholder": "输入自定义标题",
+      "bestTimeLabel": "AI最佳发布时间建议",
+      "coverLabel": "AI封面推荐",
+      "customUpload": "自定义上传",
+      "bestFrame": "最佳帧",
+      "tagLabel": "AI推荐标签（智能匹配10个）",
+      "publishHintDefault": "发布前将同步所选渠道与封面配置",
+      "requesting": "正在调用发布接口...",
+      "submit": "发布",
+      "retryLater": "请稍后重试",
+      "success": "发布成功：{platforms}；buildId={buildId}",
+      "failure": "发布失败：{message}",
+      "recommendedTitles": {
+        "title1": "【禅心】在这一念之间，看见万象清明",
+        "title2": "今日修心金句：愿心如明镜",
+        "title3": "以一张卡片，传递清净与善念"
+      },
+      "times": {
+        "time1": "建议发布：2026年04月30日 20:30",
+        "time2": "晨间共修：2026年05月01日 07:00",
+        "time3": "午后静思：2026年05月01日 13:30",
+        "time4": "晚课回向：2026年05月01日 21:00"
+      },
+      "tags": {
+        "tag1": "#禅意生活",
+        "tag2": "#佛语金句",
+        "tag3": "#内心平静",
+        "tag4": "#东方美学",
+        "tag5": "#每日修心",
+        "tag6": "#善念分享",
+        "tag7": "#清净心",
+        "tag8": "#智慧语录",
+        "tag9": "#佛学美学",
+        "tag10": "#ZENDREAM"
+      }
+    }
+  },
+  "studioPoster": {
+    "routeTitle": "佛教海报生成",
+    "pageTitle": "海报配置",
+    "smartComplete": "智能补完",
+    "smartCompletePrompt": "云端的大佛，水墨山水，极简构图，柔和金色佛光",
+    "promptLabel": "提示词",
+    "voiceInput": "语音输入",
+    "listening": "正在聆听",
+    "voiceFallback": "语音输入暂不可用，请手动输入提示词",
+    "promptPlaceholder": "描述您想要的海报意境，例如：云端的大佛，水墨风格，极简构图...",
+    "styleLabel": "风格预设",
+    "aspectRatioLabel": "画面比例",
+    "generatePreview": "生成预览",
+    "regenerate": "重新生成",
+    "generating": "正在感悟法意，绘制海报...",
+    "downloadImage": "下载图片",
+    "shareToFeed": "分享到动态",
+    "publishAction": "一键发布",
+    "historyTitle": "生成记录",
+    "historyItems": {
+      "history1": "海报方案 A",
+      "history2": "海报方案 B",
+      "history3": "海报方案 C"
+    },
+    "justGenerated": "刚刚生成",
+    "justPublished": "刚刚发布",
+    "publishedHistoryTitle": "已发布 · 佛教海报",
+    "styles": {
+      "ink": "经典水墨",
+      "mural": "敦煌壁画",
+      "modern": "现代禅风",
+      "fine": "工笔重彩"
+    },
+    "promptSuggestions": {
+      "tag1": "如来法相",
+      "tag2": "水墨山水",
+      "tag3": "工笔重彩"
+    },
+    "review": {
+      "title": "AI内容合规审核",
+      "checking": "AI正在深度审核内容合规性...",
+      "passedWithFeedback": "审核通过 + 审核意见",
+      "failedWithFeedback": "审核未通过 + 审核意见",
+      "passed": "审核通过",
+      "failed": "审核未通过",
+      "feedbackLabel": "审核意见",
+      "regenerateContent": "重新生成内容",
+      "continuePublish": "继续发布",
+      "apiSuccess": "审核接口响应成功：海报适合公开发布。",
+      "apiFailure": "审核接口响应失败：请重新生成或调整海报。",
+      "passedDetails": {
+        "detail1": "佛像与宗教符号表达庄重，无不当改写。",
+        "detail2": "画面未命中敏感元素与版权风险。",
+        "detail3": "平台规范、标题语义与视觉安全检查通过。"
+      },
+      "failedDetails": {
+        "detail1": "画面局部元素可能造成宗教符号误读。",
+        "detail2": "提示词中存在较强营销化表达，建议重新生成。",
+        "detail3": "当前海报暂不进入一键发布流程。"
+      }
+    },
+    "publish": {
+      "title": "一键发布",
+      "channelLabel": "选择发布渠道 (多选)",
+      "syncLabel": "同步发布到选中的所有平台",
+      "aiTitleLabel": "AI 推荐标题",
+      "refreshBatch": "换一批",
+      "customTitle": "自定义标题",
+      "customTitlePlaceholder": "输入自定义标题",
+      "bestTimeLabel": "AI 最佳发布时间建议",
+      "coverLabel": "AI 封面推荐",
+      "customUpload": "自定义上传",
+      "bestFrame": "最佳帧",
+      "tagLabel": "AI 推荐标签 (智能匹配 10 个)",
+      "defaultHint": "发布后保存到生成记录",
+      "requesting": "正在调用发布接口...",
+      "submit": "发布",
+      "retryLater": "请稍后重试",
+      "success": "发布成功：{platforms}；buildId={buildId}",
+      "failure": "发布失败：{message}",
+      "recommendedTitles": {
+        "title1": "【佛光海报】愿此刻安住，照见清净本心",
+        "title2": "一张海报，呈现东方禅意之美",
+        "title3": "以水墨佛光，传递慈悲与清明"
+      },
+      "times": {
+        "time1": "建议发布：2026年04月30日 20:30",
+        "time2": "早课时段：2026年05月01日 06:45",
+        "time3": "午间浏览高峰：2026年05月01日 12:20",
+        "time4": "晚间静心时段：2026年05月01日 21:10"
+      },
+      "tags": {
+        "tag1": "#佛教海报",
+        "tag2": "#禅意美学",
+        "tag3": "#水墨山水",
+        "tag4": "#修行",
+        "tag5": "#佛光",
+        "tag6": "#东方视觉",
+        "tag7": "#清净心",
+        "tag8": "#寺院美学",
+        "tag9": "#慈悲",
+        "tag10": "#ZENDREAM"
+      }
+    }
+  },
+  "studioZenVideo": {
+    "routeTitle": "禅意视频生成",
+    "pageTitle": "禅意视频生成",
+    "headerDate": "2026年04月30日",
+    "headerAvatar": "禅",
+    "headerAuthor": "慧能法师",
+    "descriptionLabel": "视频描述",
+    "descriptionLimit": "支持 500 字",
+    "descriptionPlaceholder": "描述您想要生成的禅意画面，例如：一只白鹤在烟雨朦胧的湖面上低空掠过，远方是若隐若现的古塔...",
+    "referenceLabel": "参考图片或视频 (可选)",
+    "uploadHint": "拖拽文件至此 或 点击选择",
+    "styleLabel": "风格预设",
+    "aspectRatioLabel": "画面比例",
+    "generateAction": "立即生成禅影",
+    "visionLink": "了解平台愿景",
+    "previewHint": "配置参数后点击“立即生成”",
+    "generating": "禅心雕琢中...",
+    "regenerate": "重新生成",
+    "viewHistory": "查看历史",
+    "publishAction": "一键发布",
+    "historyTitle": "本次生成历史",
+    "emptyHistory": "暂无记录",
+    "historyCount": "{count}条记录",
+    "publishedHistoryTitle": "已发布 · 禅意视频",
+    "styles": {
+      "ink": "经典水墨",
+      "dunhuang": "敦煌壁画",
+      "modern": "现代禅风",
+      "gongbi": "工笔重彩"
+    },
+    "review": {
+      "title": "AI内容合规审核",
+      "checking": "AI 正在深度审核内容合规性...",
+      "passedWithFeedback": "审核通过 + 审核意见",
+      "failedWithFeedback": "审核未通过 + 审核意见",
+      "passed": "审核通过",
+      "failed": "审核未通过",
+      "feedbackLabel": "审核意见",
+      "regenerateContent": "重新生成内容",
+      "continuePublish": "继续发布",
+      "apiSuccess": "审核接口响应成功：视频适合公开发布。",
+      "apiFailure": "审核接口响应失败：请重新生成或调整视频。",
+      "passedDetails": {
+        "detail1": "视频画面节奏舒缓，宗教表达合规。",
+        "detail2": "配乐、素材与字幕未命中版权风险。",
+        "detail3": "平台规范与敏感内容检查通过。"
+      },
+      "failedDetails": {
+        "detail1": "视频画面中存在可能引发误读的宗教符号组合。",
+        "detail2": "配乐或旁白版权风险需要重新规避。",
+        "detail3": "当前视频暂不进入一键发布流程。"
+      }
+    },
+    "publish": {
+      "title": "一键发布",
+      "channelLabel": "选择发布渠道 (多选)",
+      "syncLabel": "同步发布到选中的所有平台",
+      "aiTitleLabel": "AI 推荐标题",
+      "refreshBatch": "换一批",
+      "customTitle": "自定义标题",
+      "customTitlePlaceholder": "输入自定义标题",
+      "bestTimeLabel": "AI 最佳发布时间建议",
+      "coverLabel": "AI 封面推荐",
+      "customUpload": "自定义上传",
+      "bestFrame": "最佳帧",
+      "tagLabel": "AI 推荐标签 (智能匹配 10 个)",
+      "defaultHint": "发布后保存历史记录",
+      "requesting": "正在调用发布接口...",
+      "submit": "发布",
+      "retryLater": "请稍后重试",
+      "success": "发布成功：{platforms}；buildId={buildId}",
+      "failure": "发布失败：{message}",
+      "recommendedTitles": {
+        "title1": "【禅影】一段让心慢下来的东方影像",
+        "title2": "在水墨光影里，听见内心回声",
+        "title3": "三分钟禅修影像：让当下重新安静"
+      },
+      "times": {
+        "time1": "建议发布：2026年04月30日 20:30",
+        "time2": "明日清晨：2026年05月01日 07:30",
+        "time3": "午间静修：2026年05月01日 12:15",
+        "time4": "周末晚课：2026年05月02日 21:00"
+      },
+      "tags": {
+        "tag1": "#禅意视频",
+        "tag2": "#东方美学",
+        "tag3": "#静心",
+        "tag4": "#修行",
+        "tag5": "#禅修引导",
+        "tag6": "#水墨影像",
+        "tag7": "#空灵",
+        "tag8": "#寺院钟声",
+        "tag9": "#疗愈短片",
+        "tag10": "#ZENDREAM"
+      }
+    }
+  },
+  "studioShortVideoSlice": {
+    "routeTitle": "短视频智能切片",
+    "pageTitle": "短视频智能切片",
+    "uploadLabel": "视频素材上传",
+    "uploadHint": "拖拽视频到此处或点击选择",
+    "uploadFormatHint": "支持 MP4, MOV (最大 500MB)",
+    "platformLabel": "推送目标平台 (多选)",
+    "durationLabel": "单段视频时长",
+    "customLabel": "自定义:",
+    "secondsPlaceholder": "秒",
+    "generateAction": "智能识别精彩片段",
+    "emptyHint": "上传视频并配置参数以开始智能切片",
+    "loadingTitle": "AI深度学习视频意境中",
+    "loadingTimeHint": "预计耗时5-10秒，请稍候",
+    "resultTitle": "智能切片已完成，生成 4 段精彩视频",
+    "regenerate": "重新生成",
+    "clipLabel": "视频片段",
+    "suitablePlatformsLabel": "适合平台",
+    "previewAlt": "视频预览：{title}",
+    "aiScoreLabel": "综合 AI 评分",
+    "highlightScoreLabel": "高光潜力分",
+    "platformFitLabel": "平台适配度",
+    "scoreUnit": "分",
+    "scoreSummaryLabel": "打分说明：",
+    "publishAction": "一键发布",
+    "warningUploadFirst": "请先上传视频素材，再生成智能切片。",
+    "noPlatformSelected": "未选择平台",
+    "loadingSteps": {
+      "step1": "解析视频关键帧与场景元数据",
+      "step2": "识别高光时刻与禅意表达片段",
+      "step3": "进行内容分类与多平台适配度评分"
+    },
+    "review": {
+      "title": "AI 内容合规审核",
+      "checking": "AI 正在深度审核内容合规性...",
+      "passedWithFeedback": "审核通过 + 审核意见",
+      "failedWithFeedback": "审核未通过 + 审核意见",
+      "passed": "审核通过",
+      "failed": "审核未通过",
+      "feedbackLabel": "审核意见",
+      "regenerateContent": "重新生成内容",
+      "continuePublish": "继续发布",
+      "apiSuccess": "审核接口响应成功：切片适合公开发布。",
+      "apiFailure": "审核接口响应失败：请重新生成或调整切片。",
+      "passedDetails": {
+        "detail1": "视频片段画面与字幕语义一致。",
+        "detail2": "高光内容未命中敏感表达与版权风险。",
+        "detail3": "目标平台适配度与社区规范检查通过。"
+      },
+      "failedDetails": {
+        "detail1": "字幕语义存在可能被断章取义的片段。",
+        "detail2": "片段节奏与平台规范提示存在轻微风险。",
+        "detail3": "当前切片暂不进入一键发布流程。"
+      }
+    },
+    "publish": {
+      "title": "一键发布",
+      "channelLabel": "选择发布渠道 (多选)",
+      "syncLabel": "同步发布到选中的所有平台",
+      "aiTitleLabel": "AI 推荐标题",
+      "refreshBatch": "换一批",
+      "customTitle": "自定义标题",
+      "customTitlePlaceholder": "输入自定义标题",
+      "bestTimeLabel": "AI 最佳发布时间建议",
+      "coverLabel": "AI 封面推荐",
+      "customUpload": "自定义上传",
+      "bestFrame": "最佳帧",
+      "tagLabel": "AI 推荐标签 (智能匹配 10 个)",
+      "defaultHint": "同步发布到选中平台",
+      "requesting": "正在调用发布接口...",
+      "submit": "发布",
+      "retryLater": "请稍后重试",
+      "success": "发布成功：{platforms}；buildId={buildId}",
+      "failure": "发布失败：{message}",
+      "recommendedTitles": {
+        "title1": "钟声与茶烟：一段让你静下来的影像",
+        "title2": "十五秒高光：把禅意留给当下",
+        "title3": "寺院晨光里的修心片段"
+      },
+      "times": {
+        "time1": "建议发布：2026年04月30日 20:30",
+        "time2": "短视频黄金档：2026年05月01日 19:45",
+        "time3": "晨间触达：2026年05月01日 08:10",
+        "time4": "周末高峰：2026年05月02日 20:00"
+      },
+      "tags": {
+        "tag1": "#禅意生活",
+        "tag2": "#短视频",
+        "tag3": "#内心平静",
+        "tag4": "#茶道",
+        "tag5": "#修行",
+        "tag6": "#高光片段",
+        "tag7": "#东方美学",
+        "tag8": "#静心",
+        "tag9": "#佛学内容",
+        "tag10": "#ZENDREAM"
+      }
+    }
+  },
+  "user": {
+    "name": "觉悟居士",
+    "practiceDays": "已入定修行 524 天",
+    "initial": "悟"
+  },
+  "profile": {
+    "title": "个人中心",
+    "subtitle": "管理个人资料、消息通知、社交授权与账号安全",
+    "lastSync": "最后同步：{date}",
+    "editProfile": "编辑资料",
+    "works": "作品",
+    "likes": "获赞",
+    "following": "关注",
+    "messages": "消息中心",
+    "markAllRead": "一键已读",
+    "emptyMessages": "暂无新消息",
+    "socialBinding": "社交账号绑定",
+    "accountManagement": "账号管理",
+    "loginAccount": "登录账号",
+    "practiceDays": "修行天数",
+    "channelAuth": "渠道授权",
+    "platformCount": "{count} 个平台",
+    "securitySettings": "账号安全设置",
+    "logoutCurrent": "退出当前登录",
+    "editModalTitle": "编辑个人资料",
+    "nickname": "昵称",
+    "contact": "联系方式 (邮箱/手机)",
+    "bio": "个人简介",
+    "nicknamePlaceholder": "请输入昵称",
+    "contactPlaceholder": "请输入联系方式",
+    "bioPlaceholder": "向世界分享你的禅意生活...",
+    "nameError": "昵称不能为空且长度需在2-20位之间",
+    "contactError": "请输入有效的联系方式",
+    "avatarHint": "点击更换头像\n支持 JPG, PNG",
+    "dropHint": "或将图片拖拽至此",
+    "avatarZoom": "头像大小",
+    "avatarCropTitle": "调整头像",
+    "avatarCropHint": "拖动头像选择显示区域",
+    "changePhoto": "更换照片",
+    "resetCrop": "重置选区",
+    "saveAvatar": "保存头像",
+    "saveProfile": "保存资料",
+    "bindTitle": "绑定 {platform}",
+    "accountId": "账号名称 / ID",
+    "accountIdPlaceholder": "输入您的社交账号名称",
+    "authNote": "授权说明：绑定后，ZENDREAM 将获得在该平台同步发布禅意视频和图文内容的权限。我们承诺严格保护您的隐私，不会在未经授权的情况下访问您的个人私信或好友列表。",
+    "confirmBind": "确认授权并绑定",
+    "authorizing": "正在授权...",
+    "unbind": "解绑",
+    "bindNow": "去绑定",
+    "bound": "已绑定",
+    "unbound": "未绑定",
+    "unbindTitle": "确认解除绑定？",
+    "unbindDesc": "解绑后，您将无法通过 ZENDREAM 一键发布内容到 {platform}。此操作不可撤销，但您可以随时重新绑定。",
+    "confirmUnbind": "确认解绑",
+    "logoutTitle": "确认退出？",
+    "logoutDesc": "退出后将无法使用 AI 创作功能，您的修行数据将安全保存。",
+    "confirmLogout": "确认退出",
+    "defaultBio": "心中若有桃花源，何处不是云水间。",
+    "themes": {
+      "morning": "早：浅色禅意",
+      "evening": "晚：夜间静修",
+      "auto": "电脑模式：跟随系统"
+    },
+    "messagesData": {
+      "generatedTitle": "AI 视频生成完成",
+      "generatedContent": "您的《金刚经》意境视频已生成完毕，快去我的创作中查看并发布吧。",
+      "generatedTime": "10分钟前",
+      "publishedTitle": "发布成功",
+      "publishedContent": "《禅意生活》短视频已成功同步至 TikTok 和 YouTube。",
+      "publishedTime": "2小时前",
+      "updateTitle": "平台系统更新",
+      "updateContent": "ZENDREAM v2.0 版本已上线，新增 3D 佛像渲染引擎，欢迎体验。",
+      "updateTime": "昨天"
+    },
+    "toast": {
+      "languageChanged": "语言已切换为 {language}",
+      "themeChanged": "{theme}已启用",
+      "profileSaved": "个人资料已成功更新",
+      "avatarLoaded": "头像已载入，保存资料后生效",
+      "avatarUpdated": "头像已更新",
+      "avatarReset": "已恢复默认头像",
+      "allRead": "所有消息已标记为已读",
+      "messagesCleared": "消息已清空",
+      "messageDeleted": "消息已删除",
+      "accountRequired": "请输入账号名称",
+      "bindSuccess": "授权成功！已绑定 {platform}",
+      "unbindSuccess": "已成功解除 {platform} 绑定",
+      "securitySynced": "账号安全设置已同步",
+      "logout": "已安全退出"
+    }
+  },
+  "vision": {
+    "title": "平台愿景",
+    "missionTag": "我们的使命",
+    "headline": "以AI技术传播佛教文化\n打造佛教行业智慧服务新生态",
+    "missionText": "",
+    "fusionTitle": "弘法运维一键达成",
+    "fusionDigital": "AI佛域创作｜让佛域创作 零门槛",
+    "fusionDigitalText": "打破内容创作门槛，仅需文字描述，AI即可极速生成高清佛教图文与短视频。让每一位发心者，都能借助AI轻松创作高品质佛教内容，让智慧传播突破技术门槛，触手可及。",
+    "fusionImmersive": "AI全域引流｜让善缘链接 零距离",
+    "fusionImmersiveText": "支持全网一键分发，依托AI算法实现精准引流与自动化互动。深度沉淀社群圈层，构建从精准触达、深度互动到长期稳固的数字善缘生态。",
+    "fusionMindful": "寺院全域SaaS｜让寺院管理 零负担",
+    "fusionMindfulText": "以数字化重塑寺院服务与管理体系，提供涵盖智能导览、线上供养、法会报名及日行一善等全场景的一站式SaaS服务。支持统一管控、极速部署与定制改版，大幅降低研发成本，高效实现寺院线上全流程智慧化升级。",
+    "fusionImageAlt": "佛教与科技融合的视觉场景",
+    "teamTitle": "团队介绍",
+    "teamSubtitle": "ZENDREAM 的守护者",
+    "techTitle": "技术架构概述",
+    "techHint": "点击左侧架构层，查看核心能力说明",
+    "roadmapTitle": "未来发展规划",
+    "roadmapSubtitle": "通往无限的旅程",
+    "footerText": "愿众生得智慧，入禅境。",
+    "backHome": "回到工坊",
+    "teamMembers": {
+      "founder": {
+        "name": "玄奘工程师",
+        "role": "首席架构师 / 修行者",
+        "desc": "前硅谷 AI 专家，归国后致力于佛学数字化研究。"
+      },
+      "designer": {
+        "name": "妙音设计师",
+        "role": "创意总监 / 画师",
+        "desc": "擅长东方传统工笔画与现代极简主义美学的结合。"
+      },
+      "scholar": {
+        "name": "慧远博士",
+        "role": "首席佛学顾问 / 教授",
+        "desc": "确保 AI 生成内容的严谨性与佛教价值观的合规性。"
+      }
+    },
+    "techItems": {
+      "zenLlm": {
+        "title": "禅意微调大模型 (Zen-Fine-Tuned LLM)",
+        "desc": "基于千万级佛典、佛画数据微调，深度理解因果、无常等哲学概念。",
+        "detail": "负责经文理解、佛学语义转译、内容立意生成，让 AI 在输出前先理解语境与宗教表达边界。"
+      },
+      "multimodalEngine": {
+        "title": "多模态生成引擎 (Multi-modal Engine)",
+        "desc": "协同 Stable Diffusion 与 Sora 技术，实现从文本到高品质禅意视觉的转化。",
+        "detail": "统一调度图像、视频、音频和文案生成链路，支持从一句法语到跨平台素材包的一键生产。"
+      },
+      "zenGuard": {
+        "title": "AI 合规审核系统 (Zen-Guard)",
+        "desc": "自研的内容审查模型，确保所有生成内容符合宗教政策及伦理规范。",
+        "detail": "在生成、编辑、发布前提供多轮审核，覆盖宗教严谨性、平台规范和敏感表达风险。"
+      }
+    },
+    "roadmapItems": {
+      "vrMeditationSpace": {
+        "title": "VR 禅修空间上线",
+        "desc": "支持全景沉浸式虚拟打坐与经幡转动模拟。",
+        "detail": "以 3D 场景、空间音频和 AI 引导师构建线上禅修空间，帮助信众跨地域参与共修。"
+      },
+      "globalMonasticCommunity": {
+        "title": "全球数字僧团社区",
+        "desc": "建立基于区块链的内容共创与确权体系。",
+        "detail": "连接寺院、创作者与信众，形成可追溯的数字法布施内容协作网络。"
+      },
+      "generalZenAi": {
+        "title": "通用禅意人工智能",
+        "desc": "AI 将能够进行深度经文辩论与个性化修行指导。",
+        "detail": "面向个人修行路径提供长期陪伴式建议，支持经文问答、功课提醒和阶段性洞察。"
+      }
+    }
+  }
+}
